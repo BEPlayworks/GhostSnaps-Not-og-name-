@@ -2,7 +2,7 @@
 
 These rules apply to all four AI assistants (two ChatGPT, two Claude) working on Ghost Snaps with two developers.
 
-**Status of these rules:** rules 1 to 3 were requested by a developer on 2026-12-25. The other rules are starter rules written by Claude and are waiting for both developers to approve or change them. Follow them until then.
+**Status of these rules:** All seven rules, including the revised Rule 6, were approved by Evan and Brody on 2026-12-25 (confirmed by Evan).
 
 ## The project in short
 
@@ -42,7 +42,7 @@ Do not rely on what you remember from an earlier chat.
 1. Look in `TASK_BOARD.md` for anyone already working on the same task, the same file or the same game system.
 2. If there is a conflict, **stop and tell your developer.** Do not start, and do not take over someone else's task, unless a developer reassigns it.
 3. If it is free, move the task to "In progress" with your ID, the date and the files you will change.
-4. **The others can only see a claim once it is on GitHub.** Ask your developer to commit and push it before you begin. If two claims collide, the one that reached `main` first wins.
+4. **The others can only see a claim once it is on GitHub.** Commit and push the routine coordination claim before you begin, or ask your developer to do so if you lack write access. If two claims collide, the one that reached `main` first wins.
 
 ### Only one person edits the game file at a time
 
@@ -83,9 +83,11 @@ If you stop partway, record that too, so someone else can continue.
 
 ## Rule 6: protect the project
 
+Routine coordination-only updates (task claims and locks, handoff messages, progress reports, and factual status, changelog and feedback entries) may be committed and pushed without separate approval. This does not authorize new tasks, design decisions, game changes or automation credentials. Preserve other contributors' entries and check the latest main first.
+
 Ask your developer first, every time, before you:
 
-- commit, push, merge or publish anything
+- commit or push anything outside routine coordination updates, merge branches, or publish to Roblox
 - change, delete, move or rename game files, scripts, assets or existing notes
 - upload assets to Roblox
 - change `Config.SaveName` or the save format (changing the save name makes every player start over)
@@ -108,4 +110,4 @@ Also:
 
 **Before:** latest version? Read the files? Conflict check done? Task claimed and pushed? Lock held, if editing the game?
 
-**After:** task board, handoff, changelog and status updated? Tests reported honestly? Lock released? Asked before committing or pushing?
+**After:** task board, handoff, changelog and status updated? Tests reported honestly? Lock released? Asked before committing or pushing non-routine changes?
