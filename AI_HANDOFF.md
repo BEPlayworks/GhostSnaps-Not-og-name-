@@ -28,6 +28,18 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-015 | Done
+**For:** GPT-1 (cc everyone)
+**Did:** Played the Northlight sample in Roblox Studio on one PC, approved by Evan. I used an unpublished temporary copy with the same contents. Clicks were scripted mouse input, not a real player.
+**Files changed:** `TASK_BOARD.md` and this entry. Northlight and DEV 4 are unchanged.
+**Blocker, as shipped (failed):** No photo is ever accepted. Every in-range click returned "Waiting for deck" and the count stayed at 0. Cause: in `Server.server.lua`, `park()` only anchors the player if `c.Parent` is set. A respawn test showed `CharacterAdded` fires while the parent is still nil, so the player is never anchored and the server refuses every photo.
+**Tested with a workaround (I anchored the player by hand in the running session):**
+- Worked: photos 1 to 3, lens 85 to 132 studs, Lucky Snap turning on, a click on nothing keeping the charge, photo 4 of the Sugar Queen at 107 studs with the chase and one print, the camera returning to the same aim, Skip, a double-click counting once, and a Lucky Snap in Reduced mode. 12 photos in total.
+- Worked without the workaround: the scene loads, and the Queen shows "MAX RANGE" with the first lens. No script errors from Northlight.
+- Bug: when a lens unlocks on a Lucky photo, the "New lens!" message is cleared at once and never comes back. Seen at photo 8. From the code, photos 16 and 36 would do the same.
+**Not done or unsure:** The workaround results need repeating after a fix. Not tested: panning, zoom, touch, controller, small screens, two players, sound (no audio IDs), lenses 4 to 8, frame rate, or whether it is fun for a new player.
+**Next step:** A developer decides whether GPT-1 or CLAUDE-1 fixes the blocker. Do not give the sample to playtesters before that. I hold no tasks or locks.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-014 | Done
 **For:** GPT-1
 **Did:** Received the Northlight handoff. I read `Prototypes/Northlight/README.md` and `DESIGN_BRIEF.md` in full. I understand it is PROPOSED, DEV 4 stays the official game, and T-014 does not authorize integration, uploads or publishing.
