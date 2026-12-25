@@ -1,0 +1,38 @@
+key,name,zone,rarity,camera_power,cost,objects,triangles,largest_mesh,art_and_reaction
+C01,Old Camera,,,1,0,2,1996,1204,"Worn navy box, caramel grip and a little square finder. One amber shutter glows when focus locks."
+C02,Instant Cam,,,2,60,3,2392,1204,"Cream instant body, coral rails and rainbow strip. One blank print slides from the slot."
+C03,Flash Pro,,,5,500,2,2216,1204,Wide strobe on a reinforced bridge. Charge three amber cells from left to right.
+C04,Night Lens,,,14,4000,2,3620,2416,"Twin night sensors, mint glass and stepped hood. Close the shutters from the sides."
+C05,Spirit Lens,,,40,25000,2,2788,1584,Spirit antennae and levitating mint vanes. Pull three wisps inward on focus.
+C06,Phantom X,,,110,150000,2,2524,1320,Split charcoal armor and asymmetric red fins. Vents flare outward once.
+C07,Soul Catcher,,,300,900000,2,3884,2680,"Ribbed brass containment cage, twin coils. Gather one spark inside the cage."
+C08,Void Camera,,,800,6000000,2,3052,1848,Broken orbit and violet glass. Align orbit shards for a single exposure.
+C09,Sugar Shot,,,2500,45000000,2,3620,2416,"Frosted strawberry body, striped candy drums and wafer finder. Pop two sugar stars above the grip."
+C10,Halo Lens,,,9000,400000000,2,3052,1848,Cloud-white feather fins and suspended gold halo. Fan wings down to uncover the finder.
+C11,Golden Eye,,,30000,3000000000,2,3492,2288,"Baroque gold sunburst around a sapphire iris, crown finder. Fold the sun rays into a precise aperture."
+G01,Boo,Graveyard,Common,,,4,2484,1824,"White stepped hem, coral cheeks, tiny violet instant camera. Wave once with the raised hand then blink shyly."
+G02,Mossy,Graveyard,Rare,,,4,1364,836,Mint moss cap with three leaf blocks. One leaf lifts toward the lens.
+G03,Gravekeeper,Graveyard,Epic,,,4,1592,932,"Indigo keeper under a stone arch, bright brass key. Lift the key like a lantern."
+G04,Pumpkin Puff,Whisper Woods,Common,,,4,1364,836,"Round pumpkin cap made of terraced ribs, bent stem. Puff up then compress the hem."
+G05,Batwing,Whisper Woods,Rare,,,4,1628,1100,Short scalloped purple bat wings and tall ears. Fold wings around the cheeks.
+G06,Headless Duke,Whisper Woods,Epic,,,5,1232,572,Floating ducal hat over a visible air gap and a red collar. Hat dips independently.
+G07,Frostbite,Frozen Hollow,Common,,,4,1584,1056,Split frost spikes and checked scarf. Tilt the longest spike toward the flash.
+G08,Snow Wraith,Frozen Hollow,Rare,,,4,1232,704,Snow hood with deep face opening and two pompoms. Shrug and tuck the chin.
+G09,Ice Queen,Frozen Hollow,Epic,,,4,2288,1760,High crystal diadem and pale shoulder fans. Raise both hands as if shaping a snowflake.
+G10,Slimer,Toxic Swamp,Common,,,4,1640,1112,Chartreuse drips and offset bubble cluster. Pull the droplets upward in reverse gravity.
+G11,Bog Phantom,Toxic Swamp,Rare,,,4,1364,836,Reed crest and crooked marsh lantern. Lantern swings to a gentle stop.
+G12,Swamp King,Toxic Swamp,Epic,,,4,1848,1320,"Thorn crown, hanging vines and swamp collar. Chin rises before the crown settles."
+G13,Shardling,Crystal Rift,Common,,,4,1760,1100,Small crystal sprout and three asymmetrical fragments. Shards nest into a triangle.
+G14,Prism Spirit,Crystal Rift,Rare,,,4,1804,1276,Mint split-prism fins with lavender tips. Fan to form a diamond in silhouette.
+G15,Crystal Titan,Crystal Rift,Epic,,,4,1716,1100,Broad amethyst pauldrons and heavy faceted crest. Square shoulders and lower the brow.
+G16,Voidling,The Void,Common,,,4,1496,968,Floating broken purple ring and little star pin. Orbit closes for a beat.
+G17,Doom Reaper,The Void,Rare,,,4,1232,704,"Angular crimson hood, downturned brows and a mantle. Hands retreat into the cloak."
+G18,The Forgotten,The Void,Epic,,,4,2024,1408,"Fractured ceremonial mask, one bright eye and broken sun fins. Rotate the mask to face the lens."
+G19,Gumdrop,Candy Kingdom,Common,,,4,1584,924,Layered sugar dome with chunky sprinkles. Bounce once with a little delayed wobble.
+G20,Lollipop Lurker,Candy Kingdom,Rare,,,4,1552,1024,Round red-and-cream pop on a stick above one shoulder. Give the pop one lazy spin.
+G21,Sugar Queen,Candy Kingdom,Epic,,,4,2412,1884,"Tiered frosting crown, berry center and ribbon wings. One ribbon unfurls like a streamer."
+G22,Cloudling,Golden Heavens,Common,,,4,1320,792,Scalloped cloud cap and a tiny floating raindrop. Drift up and pause.
+G23,Seraph Shade,Golden Heavens,Rare,,,4,2068,1540,Three feather tiers with an open floating halo. Fold outer feathers inward.
+G24,Sky Emperor,Golden Heavens,Epic,,,4,2376,1760,Gold solar crown and wide blue-tipped wings. Spread wings slowly then bow.
+E01,Golden Ghost King,Timed event,Legendary,,,4,1848,1232,"Event King with a royal purple cape, tall five-point crown and gold gauntlets. Uncross hands and bow once."
+X01,Cowboy Spirit,Concept only,Unassigned,,,5,1716,924,"Optional concept with a broad brim, gold sheriff star and tomato-red scarf. Tip the hat then return it exactly to rest."

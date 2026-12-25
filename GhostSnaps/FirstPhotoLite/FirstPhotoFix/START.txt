@@ -1,0 +1,5 @@
+FirstPhoto Lite   /   Update for the existing GhostSnaps kit
+
+Extract the FirstPhotoFix folder next to the original START-HERE.txt inside your GhostSnaps folder. Keep your original files. Open the saved local test prototype in Roblox Studio. Tell Claude to read FirstPhotoFix/NEXT.txt and follow it.
+
+This small download includes the revised Studio script, a matching optional .rbxmx, the 15 revised 3D models with their textures and thumbnails, the catalog and the Blender generator. Use only one copy of the trial script. Keep the glTF, binary and palette together. The full Blender scene, duplicate unchanged assets, updated Figma boards and browser preview are omitted to keep this download small. The UI fix needs a retest in Studio.

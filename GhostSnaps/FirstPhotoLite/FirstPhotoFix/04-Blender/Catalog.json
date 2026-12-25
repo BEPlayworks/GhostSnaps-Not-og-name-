@@ -1,0 +1,335 @@
+[
+  {
+    "key": "C01",
+    "name": "Old Camera",
+    "power": 1,
+    "price": 0,
+    "base": "586384",
+    "accent": "FFA956",
+    "detail": "Worn navy box, caramel grip and a little square finder. One amber shutter glows when focus locks."
+  },
+  {
+    "key": "C02",
+    "name": "Instant Cam",
+    "power": 2,
+    "price": 60,
+    "base": "F8F4FF",
+    "accent": "FF647F",
+    "detail": "Cream instant body, coral rails and rainbow strip. One blank print slides from the slot."
+  },
+  {
+    "key": "C03",
+    "name": "Flash Pro",
+    "power": 5,
+    "price": 500,
+    "base": "283251",
+    "accent": "FFC531",
+    "detail": "Wide strobe on a reinforced bridge. Charge three amber cells from left to right."
+  },
+  {
+    "key": "C04",
+    "name": "Night Lens",
+    "power": 14,
+    "price": 4000,
+    "base": "343670",
+    "accent": "40FDD1",
+    "detail": "Twin night sensors, mint glass and stepped hood. Close the shutters from the sides."
+  },
+  {
+    "key": "C05",
+    "name": "Spirit Lens",
+    "power": 40,
+    "price": 25000,
+    "base": "774FDA",
+    "accent": "80FFF0",
+    "detail": "Spirit antennae and levitating mint vanes. Pull three wisps inward on focus."
+  },
+  {
+    "key": "C06",
+    "name": "Phantom X",
+    "power": 110,
+    "price": 150000,
+    "base": "303552",
+    "accent": "FF4F83",
+    "detail": "Split charcoal armor and asymmetric red fins. Vents flare outward once."
+  },
+  {
+    "key": "C07",
+    "name": "Soul Catcher",
+    "power": 300,
+    "price": 900000,
+    "base": "1F717F",
+    "accent": "7FFFC4",
+    "detail": "Ribbed brass containment cage, twin coils. Gather one spark inside the cage."
+  },
+  {
+    "key": "C08",
+    "name": "Void Camera",
+    "power": 800,
+    "price": 6000000,
+    "base": "392568",
+    "accent": "C379FF",
+    "detail": "Broken orbit and violet glass. Align orbit shards for a single exposure."
+  },
+  {
+    "key": "C09",
+    "name": "Sugar Shot",
+    "power": 2500,
+    "price": 45000000,
+    "base": "FF72B6",
+    "accent": "FFF09F",
+    "detail": "Frosted strawberry body, striped candy drums and wafer finder. Pop two sugar stars above the grip."
+  },
+  {
+    "key": "C10",
+    "name": "Halo Lens",
+    "power": 9000,
+    "price": 400000000,
+    "base": "98C8FF",
+    "accent": "FFD24B",
+    "detail": "Cloud-white feather fins and suspended gold halo. Fan wings down to uncover the finder."
+  },
+  {
+    "key": "C11",
+    "name": "Golden Eye",
+    "power": 30000,
+    "price": 3000000000,
+    "base": "FFAE20",
+    "accent": "64FAFF",
+    "detail": "Baroque gold sunburst around a sapphire iris, crown finder. Fold the sun rays into a precise aperture."
+  },
+  {
+    "key": "G01",
+    "name": "Boo",
+    "zone": "Graveyard",
+    "tier": "Common",
+    "base": "EBF5FF",
+    "accent": "B8E5FF",
+    "detail": "White stepped hem, coral cheeks, tiny violet instant camera. Wave once with the raised hand then blink shyly."
+  },
+  {
+    "key": "G02",
+    "name": "Mossy",
+    "zone": "Graveyard",
+    "tier": "Rare",
+    "base": "96E6AA",
+    "accent": "60BA79",
+    "detail": "Mint moss cap with three leaf blocks. One leaf lifts toward the lens."
+  },
+  {
+    "key": "G03",
+    "name": "Gravekeeper",
+    "zone": "Graveyard",
+    "tier": "Epic",
+    "base": "6E7DC8",
+    "accent": "5558A1",
+    "detail": "Indigo keeper under a stone arch, bright brass key. Lift the key like a lantern."
+  },
+  {
+    "key": "G04",
+    "name": "Pumpkin Puff",
+    "zone": "Whisper Woods",
+    "tier": "Common",
+    "base": "FFA550",
+    "accent": "FF7847",
+    "detail": "Round pumpkin cap made of terraced ribs, bent stem. Puff up then compress the hem."
+  },
+  {
+    "key": "G05",
+    "name": "Batwing",
+    "zone": "Whisper Woods",
+    "tier": "Rare",
+    "base": "825AAA",
+    "accent": "8138B6",
+    "detail": "Short scalloped purple bat wings and tall ears. Fold wings around the cheeks."
+  },
+  {
+    "key": "G06",
+    "name": "Headless Duke",
+    "zone": "Whisper Woods",
+    "tier": "Epic",
+    "base": "C83C3C",
+    "accent": "BC365E",
+    "detail": "Floating ducal hat over a visible air gap and a red collar. Hat dips independently."
+  },
+  {
+    "key": "G07",
+    "name": "Frostbite",
+    "zone": "Frozen Hollow",
+    "tier": "Common",
+    "base": "AAE1FF",
+    "accent": "5DD7FF",
+    "detail": "Split frost spikes and checked scarf. Tilt the longest spike toward the flash."
+  },
+  {
+    "key": "G08",
+    "name": "Snow Wraith",
+    "zone": "Frozen Hollow",
+    "tier": "Rare",
+    "base": "F5FAFF",
+    "accent": "9BADDB",
+    "detail": "Snow hood with deep face opening and two pompoms. Shrug and tuck the chin."
+  },
+  {
+    "key": "G09",
+    "name": "Ice Queen",
+    "zone": "Frozen Hollow",
+    "tier": "Epic",
+    "base": "50A0FF",
+    "accent": "468CFF",
+    "detail": "High crystal diadem and pale shoulder fans. Raise both hands as if shaping a snowflake."
+  },
+  {
+    "key": "G10",
+    "name": "Slimer",
+    "zone": "Toxic Swamp",
+    "tier": "Common",
+    "base": "A0F050",
+    "accent": "81D955",
+    "detail": "Chartreuse drips and offset bubble cluster. Pull the droplets upward in reverse gravity."
+  },
+  {
+    "key": "G11",
+    "name": "Bog Phantom",
+    "zone": "Toxic Swamp",
+    "tier": "Rare",
+    "base": "5A965A",
+    "accent": "48CBA6",
+    "detail": "Reed crest and crooked marsh lantern. Lantern swings to a gentle stop."
+  },
+  {
+    "key": "G12",
+    "name": "Swamp King",
+    "zone": "Toxic Swamp",
+    "tier": "Epic",
+    "base": "D2FF3C",
+    "accent": "73B731",
+    "detail": "Thorn crown, hanging vines and swamp collar. Chin rises before the crown settles."
+  },
+  {
+    "key": "G13",
+    "name": "Shardling",
+    "zone": "Crystal Rift",
+    "tier": "Common",
+    "base": "EBA0FF",
+    "accent": "A055ED",
+    "detail": "Small crystal sprout and three asymmetrical fragments. Shards nest into a triangle."
+  },
+  {
+    "key": "G14",
+    "name": "Prism Spirit",
+    "zone": "Crystal Rift",
+    "tier": "Rare",
+    "base": "78FFF0",
+    "accent": "40DCDC",
+    "detail": "Mint split-prism fins with lavender tips. Fan to form a diamond in silhouette."
+  },
+  {
+    "key": "G15",
+    "name": "Crystal Titan",
+    "zone": "Crystal Rift",
+    "tier": "Epic",
+    "base": "AA50FF",
+    "accent": "7840DC",
+    "detail": "Broad amethyst pauldrons and heavy faceted crest. Square shoulders and lower the brow."
+  },
+  {
+    "key": "G16",
+    "name": "Voidling",
+    "zone": "The Void",
+    "tier": "Common",
+    "base": "5A3C82",
+    "accent": "613BA8",
+    "detail": "Floating broken purple ring and little star pin. Orbit closes for a beat."
+  },
+  {
+    "key": "G17",
+    "name": "Doom Reaper",
+    "zone": "The Void",
+    "tier": "Rare",
+    "base": "E63246",
+    "accent": "D63B66",
+    "detail": "Angular crimson hood, downturned brows and a mantle. Hands retreat into the cloak."
+  },
+  {
+    "key": "G18",
+    "name": "The Forgotten",
+    "zone": "The Void",
+    "tier": "Epic",
+    "base": "FFD75A",
+    "accent": "D4863D",
+    "detail": "Fractured ceremonial mask, one bright eye and broken sun fins. Rotate the mask to face the lens."
+  },
+  {
+    "key": "G19",
+    "name": "Gumdrop",
+    "zone": "Candy Kingdom",
+    "tier": "Common",
+    "base": "FF8CBE",
+    "accent": "FF73B6",
+    "detail": "Layered sugar dome with chunky sprinkles. Bounce once with a little delayed wobble."
+  },
+  {
+    "key": "G20",
+    "name": "Lollipop Lurker",
+    "zone": "Candy Kingdom",
+    "tier": "Rare",
+    "base": "82DCFF",
+    "accent": "FF7668",
+    "detail": "Round red-and-cream pop on a stick above one shoulder. Give the pop one lazy spin."
+  },
+  {
+    "key": "G21",
+    "name": "Sugar Queen",
+    "zone": "Candy Kingdom",
+    "tier": "Epic",
+    "base": "FF5AA0",
+    "accent": "FF71B8",
+    "detail": "Tiered frosting crown, berry center and ribbon wings. One ribbon unfurls like a streamer."
+  },
+  {
+    "key": "G22",
+    "name": "Cloudling",
+    "zone": "Golden Heavens",
+    "tier": "Common",
+    "base": "FFFFFF",
+    "accent": "8CC6FA",
+    "detail": "Scalloped cloud cap and a tiny floating raindrop. Drift up and pause."
+  },
+  {
+    "key": "G23",
+    "name": "Seraph Shade",
+    "zone": "Golden Heavens",
+    "tier": "Rare",
+    "base": "FFEBAA",
+    "accent": "FFD17E",
+    "detail": "Three feather tiers with an open floating halo. Fold outer feathers inward."
+  },
+  {
+    "key": "G24",
+    "name": "Sky Emperor",
+    "zone": "Golden Heavens",
+    "tier": "Epic",
+    "base": "FFC846",
+    "accent": "FFB628",
+    "detail": "Gold solar crown and wide blue-tipped wings. Spread wings slowly then bow."
+  },
+  {
+    "key": "E01",
+    "name": "Golden Ghost King",
+    "zone": "Timed event",
+    "tier": "Legendary",
+    "base": "FFDA62",
+    "accent": "FFB127",
+    "detail": "Event King with a royal purple cape, tall five-point crown and gold gauntlets. Uncross hands and bow once."
+  },
+  {
+    "key": "X01",
+    "name": "Cowboy Spirit",
+    "zone": "Concept only",
+    "tier": "Unassigned",
+    "base": "FFEDC8",
+    "accent": "CF7D41",
+    "detail": "Optional concept with a broad brim, gold sheriff star and tomato-red scarf. Tip the hat then return it exactly to rest."
+  }
+]

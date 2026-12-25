@@ -1,0 +1,25 @@
+Apply this art direction to every assignment. These are six different visual jobs. Keep one identity across all of them. Study the image and timing references, then design an original Ghost Snaps treatment. Do not trace a specific icon or recreate a creator's exact interface. Remove other games' brands, watermarks, names, guns, animals, food, cash imagery and social app chrome from the work.
+
+R1 / Panels. Six examples show how headings, prominent close targets, dark containers, bright action bars, compact grids and progress read at once. Map Store to cameras and upgrades, Index to the Ghost Album, Rewards to existing gifts, Wheel to the Lucky Wheel. Training and Pen Space use the before/after information hierarchy. The daily example becomes the existing daily spin status. Borrow the visual language only. No new rebirth, pay-to-skip, streak loss or reset mechanics.
+
+R2 / Equipment. Notice one actual 3D object dominating each card, dark tinted wells, legible bright edges, colored rim lights, a shared three-quarter angle, short white names and green costs. Replace every weapon silhouette with unmistakable camera anatomy. The lens is the hero. Use a finder, grip, shutter, glass catchlight and silhouette-changing progression. Place power beside cost. Explicitly label Owned, Next, Locked, Maxed and insufficient funds. The V2 cameras have levels and power, no authored weapon rarities. Use art accents or level numbers on them. Only true ghost rarity is a rarity label.
+
+R3 / Character lineup. Read a family at thumbnail size even in silhouette. Use consistent eye spacing, block-built forms, restrained studs, one readable prop and a unique reaction to focus. Express power with profile, crown, tail, costume scale and pose. A recolor alone fails. This is a reference for the range of character shapes. None of these animals is an asset to import. The overlaid advice about other AI tools is unrelated to the design.
+
+R4 / Sticker icons. Strong deep-purple outer keyline, one offset shadow, crisp color planes, a small upper-left glint. Every icon needs a different silhouette. Create one optical weight across navigation, currencies, status, controls and locked states. Retest in grayscale and at 32 px. The actual icons are in 03-Figma/Vectors.
+
+R5 / Store. Lavender and violet spotlight panels, angled labels, one collectible per feature, controlled sparkles, pale rays, bright price strips, decisive hierarchy. Use at most one spotlight or three side-by-side features on wide screens. Stack on narrow screens. Make empty space around the lens. Keep this energy in event and featured sections. The field stays quiet. Only show a countdown or purchase when the real game supplies it.
+
+R6 / Field and comparison. Preserve an open center. After the first shot use a compact Shop / Album / Wheel / Gift dock, currency and income at an edge, one current objective, and contextual training or pen comparison showing exactly what changes. Do not display an offer, a login wall or a paragraph before the first shot. Avoid covering mobile movement, jump or system controls.
+
+V1 / Reveal clip, 26.1 s. Observed time ranges are approximate. Interpret the motion beats, not a 26-second wait.
+0–3 s   One visible trigger, step to the line. Replace with a single ghost already framed, making eye contact. Show a camera symbol and four focus corners.
+3–11 s  Bright streaks and forward travel past themed scenery. Compress into a tiny lens glint, contracting corners and 2–4 glints traveling from the target toward a print. Never make a player wait through a flight across the map.
+11–17 s  Close character reaction. Boo waves once and gives a shy blink. A special subject has its own anticipation. Let a fast shutter interrupt this pose.
+17–23 s  High-contrast dark silhouette and radial burst. Develop a blank photo into ink then color. One honest finish resolves. Avoid fake rarity cycling, odds, near-misses, repeated flashes or a fabricated probability.
+23–26.1 s  Clear name and hero pose. Resolve the actual server-approved ghost, finish, rate and reward. Move the print to the collection or fade. The result remains discoverable later. No copying of audio, characters or wording.
+
+V2 / First-time test, 14.7 s. The speaker asks for a simulated first-time visit and a redesign until the goal reads in the first ten seconds with no instruction text. Our goal is an intentional photo of a ghost. We also check whether the player understands it became a collected photo. The ten seconds are a design test, never an in-game countdown, player penalty or guarantee of retention.
+
+Shared palette and shape contract
+Ink #1C153D, panel #32265A, paper #FFFAEE, focus #62F7CD, action #FFD74D, rare #60C4FF, epic #A986FF, feedback #FF739A. Use ink on pastels and white on dark. Use warm gold for legendary. Differentiate finish using badges as well as tint. Use a physical instant print with a thicker bottom margin, a four-corner reticle, a square lens reflection and a few stepped pixels as repeated motifs. Avoid hard-to-read glows over copy. Aim for cheerful ghost photography at sunset, friendly at phone size, with surprising celebratory moments.

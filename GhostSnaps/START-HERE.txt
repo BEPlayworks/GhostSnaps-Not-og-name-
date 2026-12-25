@@ -1,0 +1,21 @@
+GHOST SNAPS    /    FIRST PHOTO KIT
+B&E Playworks    •    Private design and engineering draft
+
+THE SHORT ROUTE
+1. On your PC, unpack the ZIP. Open GhostSnaps.html in Edge or Chrome. Choose Try first photo. The Collection tab shows all 37 models. This is an offline browser study.
+2. In Claude Desktop, open the Filesystem extension → Settings → Allowed Directories → Add directory. Pick just the extracted GhostSnaps folder containing this note. Keep the existing Obsidian folder. Save and enable. File access may allow writes, so leave unrelated folders out.
+3. Open a new empty Baseplate in Roblox Studio. Leave Test Game closed. In GhostSnaps.html choose Copy Claude brief, open a new Claude Desktop chat and paste. If copying is blocked, open 02-Claude/00-Director.txt and paste its contents. The Director brief tells Claude how to use the rest of the folder. You do not need to read seven prompts.
+4. If Claude cannot insert the trial, manually paste 05-Studio/FirstPhoto.client.lua into one LocalScript under StarterPlayer → StarterPlayerScripts. Press Play. The .rbxmx is an equivalent alternative. Do not install both.
+
+FIRST-TIME PLAYER CHECK
+Choose Test. Hand the timed scene to someone who has never seen Ghost Snaps. No advice. After their first attempt ask what they were trying to do. An intentional photo within ten seconds and a correct explanation count as a pass. The clock by itself cannot prove understanding. Use a fresh person for each first visit.
+
+WHERE THINGS LIVE
+01-References   The exact six screenshots and two MP4s, renamed R1–R6 and V1–V2. Private references only.
+02-Claude       Start with 00. Then reference analysis, 2D, 3D, live gameplay, testing and records.
+03-Figma        Eight SVG layout studies, 16 icons, plus an optional native Figma board generator.
+04-Blender      Open Art/Collection.blend. G01 Boo is initially visible. Check the README for the other collections. All PNG and model filenames match Catalog.json.
+05-Studio       Working draft code and a separate future integration note. No uploads or saves needed for the trial.
+06-Test         Blank test log, model inventory, checked items and research sources.
+
+No apps on your PC were changed. Everything here is a separate draft based on your saved V2 files. Only the Figma plugin needs an editable design file. The video files are bundled as reference material and do not play in the game.

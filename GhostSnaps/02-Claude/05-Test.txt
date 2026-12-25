@@ -1,0 +1,20 @@
+Act as a first-time player researcher for Ghost Snaps. Use V2's instruction-free ten-second exercise. Test the isolated prototype first. Repeat on an authorized release candidate before drawing conclusions. Do not send invitations or collect personal information.
+
+Experiment
+Start with a fresh local session, no tips, arrows with text, narration, chat hints, HUD labels, login popups, event modals or input diagrams. Show only the game view. Do not let a new tester see this brief, a walkthrough or the catalog. Give them the screen and say only “Try this.” No hints until ten seconds have elapsed. Time from first controllable frame. Separately note join-to-ready delay so a slow load is visible. Keep audio muted for one trial. Test mouse, touch and controller separately if available.
+
+Target sequence, never an input gate
+0–1 s   Boo is clearly visible against a simple contrasting scene. The lens on Boo and focus corners imply a photograph.
+1–3 s   A one-time wave and an understated shutter cue invite a tap. Any correct input already works.
+3–6 s   A common photo is possible in a single action. Show immediate visual response, silhouette then the actual full-color print.
+6–10 s  The photo belongs in the album. Player can seek a second subject or take another photo. No timeout punishment.
+If ten seconds pass with no action, record failure before offering assistance. Keep the first shot available. The trial reports a timestamp or timeout to Output. In production, test a small nonverbal pulse before adding optional hints.
+
+Automated smoke test
+In a verified isolated Studio instance, verify the initial composition from a screenshot with the labels covered. Predict what a person would try without examining control names. Use genuine input tools if available. Record time from [GS10] rather than claiming model-response latency is human decision time. Check one intended acceptance, one missed action, fast double input, Skip, a ten-second no-input run, Next and Retry, respawn, a second initialization, short screens and reduced motion. Verify a single UI, no new errors, no rewards or data calls. If interaction tools are missing, mark the exact step unrun. A code path, a simulated click and a person's understanding are different evidence.
+
+Human check
+After the first attempt ask “What were you trying to do?” and “What happened to the ghost?” An intentional photo within 10.00 s plus an unprompted explanation of photographing a ghost is a comprehension pass. An accidental tap, a timeout or a coached tester fails that check. Record whether the photo was understood as collected separately. Distinguish system failures and invalid setups from genuine confusion. Suggested pilot target is at least 4 of 5 unfamiliar players passing on each priority device. This is a proposed iteration threshold, not a Roblox standard or a statistical conclusion.
+Use 06-Test/Trials.csv. For each person record only a random trial code, build, input, ready delay, first attempted action, time, explanation in your own words, help, outcome and one friction point. No names or account IDs.
+
+If people wait, improve eye contact and move the approaching focus corners closer. If they walk away, reduce competing scenery and strengthen the photograph cue. If they hit the ghost but miss, enlarge the interactive region. If they think it is combat, replace impact sparks with a developing print, remove damage language on the first shot and show the collected thumbnail. If the print hides too fast, keep a small last-shot thumbnail and let players inspect it. If the phone UI overlaps, reflow the dock against the real safe area. Choose exactly one change per retest. Retest with unfamiliar players. Return observed results and remaining uncertainty. Never report success from your own familiarity with the brief.

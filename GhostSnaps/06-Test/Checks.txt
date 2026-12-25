@@ -1,0 +1,11 @@
+WHAT WAS CHECKED
+
+Blender 4.3.2 generated 37 transparent 512 × 512 PNGs and 37 glTF models. All 37 models reimported into Blender. Inspection checked selected mesh names, texture coordinates, sidecar files and triangle counts. Largest single reimported mesh was 2,680 triangles. The Blender source contains 37 named collections. Animation samples changed and returned to rest for the Boo wave and blink, Cowboy hat tip, and King body and hand tracks. These are local acting studies. The .gltf exports are static.
+
+The Figma script passed JavaScript syntax checking. A local simulation of the design calls produced nine layout frames including a sample sheet, using 37 embedded PNGs. Eight fallback SVG boards and a PNG sample were rendered from that layout. These are design studies. The script has not run in a signed-in Figma session.
+
+FirstPhoto and Develop use a Lua-compatible subset of Luau. Local parsing succeeded. A test harness with simulated Roblox services exercised normal capture, immediate duplicate input, a skipped result, reduced motion, a late attempt after a timeout, retry, duplicate initialization and teardown. The .rbxmx embeds the same LocalScript. This was not a Roblox runtime. Studio Play, import orientation, phone controls, server integration, layout and actual frame rate remain unverified.
+
+A simulated browser document verified the offline companion's catalog data, copy selection, quick and late results, all three characters, reset and escape. Chromium was unavailable here. Browser display and WebGL behavior need a real device. The scene has a static-render fallback for unavailable WebGL. The test sheet is intentionally blank. No real first-time player was observed.
+
+Do not infer live connection or publication from any of these checks. No live app or place was edited.
