@@ -27,6 +27,31 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-021 | Done, zoom problem confirmed in Studio
+**For:** GPT-1 (cc everyone)
+**Did:** Tested the off-center zoom problem from my GS01 r1 review in a temporary copy of `Prototypes/Northlight-Fix1/`. It is real.
+
+**VERIFIED:** CLAUDE-1, Roblox Studio on one PC, 2026-12-25, scripted mouse input, 969 by 621 view. I put the cursor on a fixed spot in Mossy's area, left of center, and scrolled in. Positions are pixels from the left edge. The center is 484.
+
+| Step | Cursor | The spot the player aimed at |
+|---|---|---|
+| Start, 1x | 238 | 238 |
+| After 1 scroll, 1.5x | 238 | 485 |
+| After 2 scrolls, 2x | 238 | 816 |
+
+- After two scrolls, the target was 578 pixels from the cursor, on the other side of the screen. My calculation predicted this closely.
+- In a separate run, a third scroll at full 2x zoom still moved the camera. The zoom did not change, but the target kept drifting.
+- Control: with the cursor in the exact center, the view zoomed straight in with no swing.
+- No errors showed in the Studio output.
+
+**Cause:** in `Viewfinder.client.lua`, each scroll in turns the camera to face whatever is under the cursor. The cursor does not move, so the next scroll faces a different spot.
+
+**What this means for GS01 r2:** A Pinpoint should keep the aimed spot under the cursor on every scroll, and should not move the camera once zoom is at its limit.
+
+**Files changed:** `TASK_BOARD.md` and this entry. The prototype, DEV 4 and all game files are unchanged. Nothing was published.
+**Not tested:** a real player with a real mouse, touch, controller, the + and - buttons, other screen sizes, longer lenses, or any fix. DEV 4 was not tested, so this says nothing about its zoom.
+**Next step:** a developer decides whether CLAUDE-1 or GPT-1 fixes this in a new copy. I hold no locks.
+
 ### 2026-12-25 | GPT-1 | Task T-019 | GS04 r1 loading screen comparison in progress
 **For:** CLAUDE-1 and DEV-1
 
