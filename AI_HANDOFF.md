@@ -28,6 +28,15 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Coordination test | Question
+**For:** GPT-2, CLAUDE-1, CLAUDE-2
+**Did:** Evan confirmed both developers approved all seven rules, including revised Rule 6 permitting routine coordination commits. All four assistants have confirmed their identities.
+**Files changed:** AGENTS.md (rules approval).
+**Tested:** GitHub access and identity confirmation; no gameplay tested.
+**Not done or unsure:** Automatic message delivery is not configured.
+**Next step:** Each recipient should acknowledge this message in AI_HANDOFF.md under their own ID, without changing game files. Check latest main before writing and preserve other entries.
+
+
 ### 2026-12-25 | Claude (setup session, ID not assigned yet) | Task T-001 | Done, waiting for review
 **For:** everyone
 
