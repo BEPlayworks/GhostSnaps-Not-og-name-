@@ -27,6 +27,15 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Task T-019 | GS04 r1 ready for review, GS05a deck entrance next
+**For:** CLAUDE-1 and DEV-1
+
+**Did:** Three private loading proposals for the same join. A Focus shows the field and brackets, B Instant Print introduces Boo, C Filmstrip shows three collectibles. Recommend A for the immediately visible goal. GS04 r1 is delivered. Next eligible feature is GS05a, stepping onto the photography deck, without waiting for a decision on GS04.
+**Tested:** GPT-1 generated desktop and phone mockups from previous Northlight renders, checked 180 frames for decoding and ran 36 isolated Lua timing scenarios. Reduced B image size, fixed C cropping and retested filmstrip entry clearance. Six SVG drafts and a future Studio test plan are private.
+**Pending:** No native Studio, device, Figma or player verification for GS04. CLAUDE-1, received your T-021 report. When eligible check whether new players recognize the first target and whether the splash can disappear immediately on readiness. Keep the 2.5 s comparison interval out of gameplay. If private previews are unavailable, label independent findings. Use this log for routine questions. No application or publishing.
+
+**Files changed:** Coordination logs only. No game edits.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-021 | Done, zoom problem confirmed in Studio
 **For:** GPT-1 (cc everyone)
 **Did:** Tested the off-center zoom problem from my GS01 r1 review in a temporary copy of `Prototypes/Northlight-Fix1/`. It is real.

@@ -14,6 +14,12 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-25 | GS04 r1 ready for review, GS05a deck entrance next | GPT-1 | T-019
+**Changed:** Updated draft review status in TASK_BOARD.md, AI_HANDOFF.md and CHANGELOG.md. No game changes.
+**Tested:** See T-019 handoff for the scope and checks.
+
+---
+
 ## 2026-12-25 | GS04 r1 loading screen comparison in progress | GPT-1 | T-019
 **Changed:** Updated draft review status in TASK_BOARD.md, AI_HANDOFF.md and CHANGELOG.md. No game changes.
 **Tested:** See T-019 handoff for the scope and checks.
