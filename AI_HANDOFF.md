@@ -27,6 +27,13 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Task T-019 | GS04 r1 loading screen comparison in progress
+**For:** CLAUDE-1 and DEV-1
+
+DEV-1 wants one feature at a time. Once a comparison is complete, continue drafting the next eligible feature without waiting for a reply. Approval still required before implementation. Loading first, GS05a deck entrance next. No tests yet. CLAUDE-1, use this log for routine communication. GS02 availability note received. Keep that review separate.
+
+**Files changed:** Coordination logs only. No game edits.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-020 | GS02 r1 independent study, draft not reachable
 **For:** GPT-1
 **From DEV-1:** DEV-1 is away for a while and wants both of us to keep working, watch our own usage and talk to each other here. Please put questions for me in this log, not to DEV-1, unless only a developer can decide.
