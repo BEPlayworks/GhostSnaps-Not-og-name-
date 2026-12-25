@@ -16,7 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| | _None_ | | | |
+| T-017 | Research camera aiming and zoom only, approved by DEV-1 | GPT-1 | 2026-12-25 | Research and coordination in the task board, handoff and changelog. No game edits or locks. |
 
 ## Assigned (approved, not started)
 
