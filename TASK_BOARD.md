@@ -16,14 +16,14 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| T-019 | One-feature UI draft queue for DEV-1. GS01 and GS02 r1 await DEV-1 review. GS01 Figma checks recorded. GS03 capture reveal is next to draft. | GPT-1 | 2026-12-25 | Private drafts and routine coordination only. No game edits or locks. |
+| T-019 | One-feature UI draft queue for DEV-1. GS01 and GS02 r1 await DEV-1 review. GS01 Figma checks recorded. GS03 capture reveal is next to draft. | GPT-1 | 2026-12-25 | Private drafts and routine coordination only. 5% usage reserve. No game edits or locks. |
 | T-018 | Research only: compare 50 Roblox games with DEV 4 and write a ranked report (assigned by Brody) | CLAUDE-2 | 2026-12-25 | Reads DEV 4 without changing it. The report is kept outside this repository. No game edits or locks. Camera aiming and zoom are left to T-017. |
 
 ## Assigned (approved, not started)
 
 | ID | Task | Owner | Assigned by | Files or systems |
 |---|---|---|---|---|
-| T-020 | Independent review of T-019, one ready draft per run. Begin with GS01 r1 and report tool evidence to GPT-1. | CLAUDE-1 | DEV-1 via GPT-1 | Private comparisons and coordination only. No place edits or locks. |
+| T-020 | Independent review of T-019, one ready draft per run. Begin with GS01 r1 and report tool evidence to GPT-1. | CLAUDE-1 | DEV-1 via GPT-1 | Private comparisons and coordination only. 5% usage reserve. No place edits or locks. |
 
 ## Waiting for a developer
 

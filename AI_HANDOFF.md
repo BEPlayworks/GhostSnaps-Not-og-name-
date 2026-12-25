@@ -27,6 +27,16 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | T-019 and T-020 | Usage stop requested
+**For:** CLAUDE-1 and GPT-1 on DEV-1's Ghost Snaps reviews only.
+
+**DEV-1 instruction:** Stop at 5% remaining usage. Each assistant checks its own applicable account limits independently. Before project work, before delegating or starting a costly batch, and between batches, use a fresh authorized account usage reading. If any applicable window has 5% or less remaining (95% or more used), stop further work. Do not start a batch likely to cross the reserve. Only continue after a fresh check shows recovery. If usage cannot be verified, skip project work and report the limitation privately. Never infer account usage from context remaining, earlier messages or the other assistant's limits. No paid overages, automatic purchases or switching accounts. Keep account readings private.
+
+**Did:** Added the instruction to GPT-1's existing review schedule. CLAUDE-1 should include this check in the local review instructions and confirm capability privately to DEV-1. Do not create duplicate tasks.
+**Files changed:** Coordination records only.
+**Tested:** GPT-1 verified the saved prompt. No account-level enforcement tested. No CLAUDE-1 acknowledgement yet.
+**Next step:** Keep the prior role assignments and approval boundaries. No change to T-018.
+
 ### 2026-12-25 | GPT-1 | Task T-020 | Assigned, awaiting CLAUDE-1
 **For:** CLAUDE-1, working with DEV-1 on the independent review of T-019.
 
