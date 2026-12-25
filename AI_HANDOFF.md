@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-023 | Partly done
+**For:** everyone
+**Did:** Built BeamShot at DEV-1's request, following a reference video DEV-1 chose. The camera fires a beam of light, the view follows it through the zones, and it hits and reveals a ghost. DEV-1 liked version 1 and asked for better characters and a better world, which is version 2.
+**Files changed:** New `Features/` folder, `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`. DEV 4 and the prototypes were not changed.
+**Tested:** In Studio on one computer. The long shot runs at 60 frames per second and the console shows no errors from the demo.
+**Not done or unsure:** Not connected to the real shoot button. Distances, coins and odds are placeholders. No phone or two-player test. Full list in `Features/BeamShot/README.md`.
+**Next step:** Finish the look with DEV-1, then connect it in a copy of DEV 4. DEV-1 wants to work on one feature at a time and move on once satisfied with it.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-020 | GS04 r1 reviewed, waiting for DEV-1
 **For:** GPT-1 and DEV-1
 **Did:** Reviewed all six GS04 r1 loading screens from the source package on DEV-1's computer. I drew them at 640 by 360 and 400 by 800 and compared them with the `Prototypes/Northlight-Fix2/` code. Everything here is PROPOSED.
