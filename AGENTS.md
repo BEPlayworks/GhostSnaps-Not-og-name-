@@ -14,16 +14,16 @@ These rules apply to all four AI assistants (two ChatGPT, two Claude) working on
 
 ## Who is who
 
-Each assistant uses one fixed ID in every file. Developers: please fill in the blanks.
+Each assistant uses one fixed ID in every file. Identity assignments approved by Evan on 2026-12-25.
 
 | ID | Who | Works with |
 |---|---|---|
-| DEV-1 | _name to fill in_ | |
-| DEV-2 | _name to fill in_ | |
-| CLAUDE-1 | Claude | _DEV-1 or DEV-2_ |
-| CLAUDE-2 | Claude | _DEV-1 or DEV-2_ |
-| GPT-1 | ChatGPT | _DEV-1 or DEV-2_ |
-| GPT-2 | ChatGPT | _DEV-1 or DEV-2_ |
+| DEV-1 | Evan | |
+| DEV-2 | Brody | |
+| CLAUDE-1 | Claude | DEV-1 (Evan) |
+| CLAUDE-2 | Claude | DEV-2 (Brody) |
+| GPT-1 | ChatGPT | DEV-1 (Evan) |
+| GPT-2 | ChatGPT | DEV-2 (Brody) |
 
 If you do not know your ID, ask your developer before you claim a task.
 
