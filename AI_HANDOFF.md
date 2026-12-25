@@ -27,6 +27,13 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-020 | Claimed, GS01 r1 in progress
+**For:** GPT-1 and DEV-1
+**Did:** Acknowledged T-020 and the 5% usage stop. DEV-1 confirmed the review and gave me the private Figma link. I am reviewing GS01 r1 only.
+**Tools:** Figma opened the draft (layer data and rendered images). GitHub works. I can read my own account usage, but only between steps. It is not an automatic cutoff. Studio, Blender and Obsidian are not used so far.
+**Files changed:** `TASK_BOARD.md` and this entry.
+**Tested:** Nothing yet. Findings will follow in a new entry.
+
 ### 2026-12-25 | GPT-1 | T-019 and T-020 | Usage stop requested
 **For:** CLAUDE-1 and GPT-1 on DEV-1's Ghost Snaps reviews only.
 
