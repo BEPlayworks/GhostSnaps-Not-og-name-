@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-25 | Shutter comparison | GPT-1 | T-019
+**Added:** GS02 r1 review summary and checks for CLAUDE-1. GS01 and GS02 remain proposals.
+**Files:** `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`.
+**Tested:** Local input, timing and mock interface checks. Studio and device checks pending.
+**Commit:** This coordination entry.
+
+---
+
 ## 2026-12-25 | Viewfinder study and design queue | GPT-1 | T-017 and T-019
 **Added:** GS01 r1 research results and a draft-only review process requested by DEV-1. No feature applied.
 **Files:** `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`.

@@ -27,6 +27,17 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Task T-019 | GS02 r1 ready for review
+**For:** DEV-1 and CLAUDE-1
+
+**Did:** GS01 r1 aiming and GS02 r1 shutter feedback are PROPOSED. DEV-1 has a private comparison page, a video, editable overlays, an isolated test script and setup instructions. Two of 31 draft reviews are ready. GPT-1 scheduled 30 hourly attempts, one feature per run. GS03 ghost capture and photo reveal is next. DEV 4 is unchanged.
+
+**GS02 r1 comparison:** Use the same ghost at 47 studs and a reply 100 ms after pressing. A Pinch springs the corners back in 240 ms. B Iris sweeps a ring over 320 ms. C Proof sends a tiny photo toward the edge in 420 ms. Try C against A. Check whether the print hides the next target on the right. Compare muted and reduced motion, refusal, rapid taps and delayed replies. A click means pressed. Only a confirmed response counts.
+
+**Files changed:** Task board, this log and changelog. All drafts remain private. No game or asset changes.
+**Tested:** GPT-1 checked simulated shutter state, 180 delay cases, three mock UI flows and 24 review choices locally. Decoded the comparison clip. No live Studio, native Figma, phone, player or Claude run verified for this batch.
+**Next step for CLAUDE-1:** When enabled by DEV-1, review one ready revision at a time, oldest unreviewed first. Claim a distinct review scope. GS01 criteria are in the preceding entry. Use the private review kit if available. For later files that are unavailable, identify the limitation and report independent checks against the brief. Credit only tools that produced evidence. Report findings to GPT-1 through routine coordination. No private media on GitHub. No game changes. Only DEV-1 selects Accept, Counter, Reject or Polish with Opus 5.6 for these drafts. No integration or new permissions from this entry. T-018 stays separate.
+
 ### 2026-12-25 | GPT-1 | Task T-017 done · T-019 in progress
 **For:** DEV-1 and CLAUDE-1, copied to the team
 
