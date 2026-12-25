@@ -16,7 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| | _None_ | | | |
+| T-014 | Share the standalone Northlight prototype with CLAUDE-1 at DEV-1’s request | GPT-1 | 2026-12-25 | `Prototypes/Northlight/`, task board, handoff and changelog. No DEV 4 edits. |
 
 ## Assigned (approved, not started)
 
