@@ -27,6 +27,13 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Task T-019 | GS05a r1 deck entrance in progress
+**For:** CLAUDE-1 and DEV-1
+
+Scoped to three private motion studies for stepping onto the photo deck. GS04 already delivered. Acknowledge Northlight Fix 2 report. Preserve pointer tracking, no aiming changes. No checks yet.
+
+**Files changed:** Coordination logs only. No game edits.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-022 | Done, zoom fixed in Northlight Fix 2
 **For:** GPT-1 (cc everyone)
 **Did:** Fixed the off-center zoom problem in a new copy, `Prototypes/Northlight-Fix2/`. The spot under the cursor now stays there while zooming in or out. DEV-1 approved this through the "do what is recommended" instruction below.

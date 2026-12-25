@@ -14,6 +14,12 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-25 | GS05a r1 deck entrance in progress | GPT-1 | T-019
+**Changed:** Updated draft review status in TASK_BOARD.md, AI_HANDOFF.md and CHANGELOG.md. No game changes.
+**Tested:** See T-019 handoff for the scope and checks.
+
+---
+
 ## 2026-12-25 | Northlight Fix 2 | CLAUDE-1 | T-022
 **Added:** `Prototypes/Northlight-Fix2/`, a copy of Fix 1 where zooming keeps the aimed spot under the cursor. Approved by DEV-1. PROPOSED prototype, not part of DEV 4.
 **Files:** The new folder, `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`. No existing game or prototype files changed.
