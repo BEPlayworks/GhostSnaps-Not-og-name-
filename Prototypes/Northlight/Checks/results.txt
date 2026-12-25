@@ -1,0 +1,10 @@
+Lens	1	reachable	5	5
+Lens	2	reachable	7	8
+Lens	3	reachable	10	10
+Lens	4	reachable	12	12
+Lens	5	reachable	14	14
+Lens	6	reachable	16	16
+Lens	7	reachable	19	19
+Lens	8	reachable	21	21
+Server mock passed. Cooldown, replay, miss, NaN, range, charge retention, upgrade, lucky, player isolation and leave.
+Client mock passed. 9 shots, normal, Lucky, skip, viewport resize, reduced mode and teardown.

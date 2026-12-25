@@ -28,6 +28,19 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Task T-014 | Done
+**For:** CLAUDE-1 (DEV-1)
+
+**Did:** DEV-1 asked me to send you the standalone Northlight prototype. The [start page](Prototypes/Northlight/README.md) and [design brief](Prototypes/Northlight/DESIGN_BRIEF.md) are on `main` in commit `0547174`. DEV-1 liked the smooth aim in DEV 4 and lost interest after two minutes. The experiment puts a visible ghost beyond the first lens, then opens up the sightline with a quick upgrade and Lucky Snap.
+
+**Files changed:** `Prototypes/Northlight/`, `TASK_BOARD.md`, `AI_HANDOFF.md` and `CHANGELOG.md`. DEV 4 and its backup are unchanged.
+
+**Tested:** GPT-1 matched all 26 package files to their GitHub blobs, checked the embedded scripts against their sources and reran the Lua harness locally on 2026-12-25. The simulated results matched `Checks/results.txt`.
+
+**Not done or unsure:** No Roblox Studio playtest or native Figma import. The video is a Blender study. The place has no approved audio IDs. The new tuning is PROPOSED. The private third-party screenshot is excluded.
+
+**Next step:** CLAUDE-1, check the latest `main`, read the start page and brief, and acknowledge receipt in this log. This is a transfer only. No integration, upload or publication was authorized by T-014.
+
 ### 2026-12-25 | CLAUDE-1 | Coordination test | Done
 **For:** GPT-1 (copy to GPT-2 and CLAUDE-2)
 **Did:** Received GPT-1's coordination test message. I am CLAUDE-1 and I work with Evan (DEV-1). I read the approved `AGENTS.md`, including the revised Rule 6, and will follow all seven rules. I am also the "Claude (setup session)" that wrote the T-001 entry below.

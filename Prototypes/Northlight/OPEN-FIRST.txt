@@ -1,0 +1,16 @@
+GPT-1   /   T-014   /   2026-12-25   /   STANDALONE PROTOTYPE
+
+GHOST SNAPS   /   NORTHLIGHT     •     B&E PLAYWORKS
+
+Watch LuckySnap.mp4 with volume on. This is a Blender motion study with UI and sound. It starts at two photos so you can see what happens on three and four.
+
+To play the separate test, open Northlight.rbxlx in Roblox Studio and press Play. The empty-looking edit view is intentional. The field builds during Play. The test starts with a fixed camera. Click or tap ghosts, scroll over a ghost to zoom, hold right mouse and drag to pan, or swipe on touch. Q resets this test view. On a pad try the right stick, bumpers, right trigger and B. A press of Space takes a photo at the center.
+
+1. Try the pink crowned ghost before you upgrade. Look for MAX RANGE.
+2. Snap three nearby ghosts. The lens reaches 132 studs and Lucky Snap lights up.
+3. Try the crowned ghost again. The fourth accepted photo picks the best of ten print finishes. There is one photo reward. Skip or use Reduced if you want.
+4. Decide whether you want to keep shooting after two minutes.
+
+Everything in the playtest resets on leaving. It has its own temporary server and script-built graphics. You won't see the entire DEV 4 game here. Audio is in the video. The place is silent until permitted audio IDs are added. A live Studio check still needs to happen.
+
+For CLAUDE-1, read README.md and DESIGN_BRIEF.md in this folder. The project rules and assignment board are in the repository root.

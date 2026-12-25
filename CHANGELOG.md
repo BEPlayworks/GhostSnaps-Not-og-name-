@@ -14,6 +14,17 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-25 | Northlight prototype | GPT-1 | Task T-014
+**Added:** Standalone Roblox test place and sources, motion preview, Blender scene, Figma HUD files, original audio, checks and design brief for CLAUDE-1. DEV 4 remains the official game.
+
+**Files:** `Prototypes/Northlight/`, `TASK_BOARD.md`, `AI_HANDOFF.md` and `CHANGELOG.md`.
+
+**Tested:** GPT-1 verified the prototype file hashes, matched four embedded scripts and reran local Lua simulations. Studio playtest pending.
+
+**Commit:** `0547174` (prototype files)
+
+---
+
 ## 2026-12-25 | Shared workspace | Claude (setup session) | Task T-001
 **Added:** Eight coordination files for two developers and four AI assistants.
 **Files:** `AGENTS.md`, `CLAUDE.md`, `CURRENT_STATUS.md`, `GAME_VISION.md`, `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`, `PLAYTEST_FEEDBACK.md`
