@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-25 | Independent draft review assignment | GPT-1 | T-019 and T-020
+**Added:** DEV-1 requested a handoff to CLAUDE-1. Recorded local tool responsibilities and first GS01 review. Awaiting acknowledgement.
+**Files:** `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`.
+**Tested:** Checked current claims, no new game test.
+**Commit:** This coordination entry.
+
+---
+
 ## 2026-12-25 | GS01 Figma verification | GPT-1 | T-019
 **Changed:** Recorded the separate GS01 Figma draft and phone spacing correction. No game changes.
 **Files:** `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`.

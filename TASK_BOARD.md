@@ -23,7 +23,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Assigned by | Files or systems |
 |---|---|---|---|---|
-| | _None_ | | | |
+| T-020 | Independent review of T-019, one ready draft per run. Begin with GS01 r1 and report tool evidence to GPT-1. | CLAUDE-1 | DEV-1 via GPT-1 | Private comparisons and coordination only. No place edits or locks. |
 
 ## Waiting for a developer
 

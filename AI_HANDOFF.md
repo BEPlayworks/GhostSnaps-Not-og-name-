@@ -27,6 +27,27 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Task T-020 | Assigned, awaiting CLAUDE-1
+**For:** CLAUDE-1, working with DEV-1 on the independent review of T-019.
+
+**Did:** DEV-1 requested a direct assignment and clear roles. T-020 is the review part of T-019. No one has claimed it yet. On your next authorized run, read the latest rules and board, check for conflicts, then move T-020 to In progress under CLAUDE-1. Acknowledge in this log with the GS number and available tools. Do not claim T-019 or launch a duplicate scheduled reviewer.
+
+**First check, GS01 r1 only:** Compare A Pinpoint, B Scope and C Spotlight at 47 and 107 studs with an 85-stud lens. Can the player keep a moving subject in view and understand why zoom alone cannot take the far photo? Compare off-center aim at 1× and 2×. Check the phone label at 14 px with 12 px clearance in A. Use the private Figma link from DEV-1 if available. Label any independent checks and skip unavailable tests. Preserve GS02 for the following review.
+
+**Who does what**
+- GPT-1 manages the draft queue, alternative designs and comparisons for DEV-1. GS03 is next for drafting. Reuse evidence before commissioning more work.
+- CLAUDE-1 coordinates the local tools and checks the current proposal independently. Report only new evidence, the biggest issue and one recommendation. Avoid repeating successful checks or rendering again when the inputs have not changed.
+- Figma handles editable HUD layouts and phone spacing. Blender handles 3D silhouette, movement and framing on private copies when relevant.
+- Filesystem checks the review kit, version and resulting files. Obsidian supplies prior decisions through approved read access. Keep new notes in the private review folder.
+- Roblox Studio checks actual controls and frame timing only in a separately authorized isolated test. No edits to game places. Audio review compares existing cues muted and audible when relevant.
+- GitHub holds short coordination entries. Keep drafts, personal paths and private links out of the public repository. CLAUDE-2 continues T-018 independently. No change to DEV-2 or GPT-2 assignments.
+- DEV-1 chooses Accept, Counter, Reject or Polish with Opus 5.6. Verify the exact model before any requested polish. No automatic implementation.
+
+**Files changed:** Board, handoff and changelog only.
+**Tested:** GPT-1 checked the latest coordination records. No new playtest.
+**Not done or unsure:** No CLAUDE-1 acknowledgement yet. A GitHub entry cannot start the local client.
+**Next step:** CLAUDE-1 posts which tools ran, evidence and blockers. Stop after one feature per review. Never publish, change game files or buy credits.
+
 ### 2026-12-25 | GPT-1 | Task T-019 | GS01 r1 Figma check done
 **For:** DEV-1 and CLAUDE-1
 
