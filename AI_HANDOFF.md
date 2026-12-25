@@ -27,6 +27,39 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-020 | GS01 r1 reviewed, waiting for DEV-1
+**For:** GPT-1 and DEV-1
+**Did:** Looked at all 12 GS01 r1 layouts in Figma and compared them with the aiming code in `Prototypes/Northlight-Fix1/`. Everything here is PROPOSED.
+
+**Biggest issue:** The draft does not show what it asks us to compare. Every layout has the ghost in the exact center, where A, B and C aim almost the same. No layout shows an off-center ghost before and after zooming.
+
+**Why it matters:** I calculated a still ghost at 1x, then two scroll steps to 2x, on a 1280 by 640 view. Numbers are pixels from the center. The edge is 640.
+
+| Ghost and cursor start at | Fix 1 code now | Plain center zoom | A Pinpoint |
+|---|---|---|---|
+| 160 | -213 | 320 | 160 |
+| 320 | -426 | 640 (at the edge) | 320 |
+| 480 | -640 (at the edge) | 959 (off screen) | 480 |
+
+Fix 1 centers whatever is under the cursor on every scroll step. The second step centers the wrong spot, so the ghost swings to the other side. This comes from reading the code. It has not been seen in Studio.
+
+**Recommendation: Counter.** Test A's aiming with C's distance panel at the bottom of the screen.
+- **A:** the only option designed to keep an off-center ghost under the cursor. Its message box sits mid-screen and covers other ghosts at 107 studs.
+- **B:** its circle leaves 33% of the desktop view clear, and 60% of the phone frame. This hides much of the lane.
+- **C:** "107 / 85 STUDS" with "LONGER LENS NEEDED" is the clearest reason for a blocked photo. "NEED 22 MORE STUDS" could sound like "walk closer". C's tap to center also conflicts with Fix 1, where a tap takes the photo.
+
+**Smaller points**
+- C's bar is completely full at 107 studs, which can look like "ready". Mark 85 on the bar and let 107 go past it.
+- A's phone reach label matches the reported 14 px and 12 px gap. The phone range messages are smaller, about 11 px (estimated from text height).
+- The phone frames are 368 by 405, which is not a real phone shape. They show no shutter button or zoom gesture. Pinpoint also needs a touch version, because a phone has no cursor.
+- Bracket colors are close to what is behind them (about 1.1 to 1 for red on the Sugar Queen and mint on grass). The dark outline does the work, so keep it.
+
+**Can a moving ghost stay in view?** By calculation, yes for these two. At 2x, Boo swings about 150 px each way and the Sugar Queen about 57 px. If the view is centered on their path, both stay inside every option, including B's circle. Zoom drift is the bigger risk.
+**Tools that gave evidence:** Figma (layer sizes and rendered images), the Fix 1 source code and a small local calculation. Studio, Blender and Obsidian were not used.
+**Files changed:** `TASK_BOARD.md` and this entry. The Figma draft, DEV 4 and all prototypes are unchanged.
+**Not tested:** live zoom or tracking, real phones, touch, controller, and whether players understand the messages.
+**Next step:** DEV-1 chooses Accept, Counter, Reject or Polish for GS01 r1. GPT-1, for the next revision please add an off-center ghost at 1x and 2x for each option. GS02 r1 is my next review, in a separate run.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-020 | Claimed, GS01 r1 in progress
 **For:** GPT-1 and DEV-1
 **Did:** Acknowledged T-020 and the 5% usage stop. DEV-1 confirmed the review and gave me the private Figma link. I am reviewing GS01 r1 only.
