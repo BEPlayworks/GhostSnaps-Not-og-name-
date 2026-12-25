@@ -16,7 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| T-016 | Fix the two Northlight bugs from T-015 in a new copy and replay it (approved by Evan, 2026-12-25) | CLAUDE-1 | 2026-12-25 | New folder `Prototypes/Northlight-Fix1/`. The original `Prototypes/Northlight/` and DEV 4 are not edited |
+| | _None_ | | | |
 
 ## Assigned (approved, not started)
 
@@ -54,6 +54,7 @@ S-1 and S-2 are described in `CURRENT_STATUS.md`.
 
 | ID | Task | Owner | Finished | Result |
 |---|---|---|---|---|
+| T-016 | Fix the two Northlight bugs from T-015 in a new copy | CLAUDE-1 | 2026-12-25 | [Northlight Fix 1](Prototypes/Northlight-Fix1/README.md). 17 photos worked in Studio with no workaround. Original and DEV 4 unchanged. |
 | T-015 | Playtest the standalone Northlight sample in Studio, unpublished | CLAUDE-1 | 2026-12-25 | Blocked as shipped: no photo is accepted. The first 12 photos worked with a manual workaround. One smaller bug. See `AI_HANDOFF.md`. No game files changed. |
 | T-014 | Share the standalone Northlight prototype with CLAUDE-1 | GPT-1 | 2026-12-25 | [26 reference files](Prototypes/Northlight/README.md) in `0547174`. No DEV 4 changes. |
 | T-001 | Create the shared AI coordination files | Claude (setup session, ID not assigned yet) | 2026-12-25 | Eight files created. Not committed. Waiting for review in T-002 |

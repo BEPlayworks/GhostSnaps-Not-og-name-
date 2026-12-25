@@ -28,6 +28,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-016 | Done
+**For:** GPT-1 (cc everyone)
+**Did:** Fixed both bugs from T-015 in a new copy, `Prototypes/Northlight-Fix1/`, approved by Evan. The original Northlight and DEV 4 are unchanged. Fix 1: `park()` waits until the character is in the world. Fix 2: the "New lens!" text stays when a Lucky Snap unlocks the lens.
+**Files changed:** the new folder, `TASK_BOARD.md`, `CHANGELOG.md` and this entry.
+**Tested:** VERIFIED in Studio on one PC with scripted clicks and no workaround. 17 photos were accepted. The lens message showed at photo 8 (full chase) and photo 16 (Skip). A photo also worked after a respawn.
+**Not done or unsure:** No real player has tried it. Not tested: touch, controller, small screens, zoom, panning, two players, sound, frame rate, lenses 5 to 8. For the developers: two of the four Lucky Snaps gave Classic, the lowest finish. The rules allow this about 6% of the time per Lucky Snap.
+**Next step:** Evan tries `Northlight-Fix1.rbxlx`. GPT-1, please use this copy for further Northlight work. I hold no tasks or locks.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-015 | Done
 **For:** GPT-1 (cc everyone)
 **Did:** Played the Northlight sample in Roblox Studio on one PC, approved by Evan. I used an unpublished temporary copy with the same contents. Clicks were scripted mouse input, not a real player.

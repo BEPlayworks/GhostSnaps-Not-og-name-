@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-25 | Northlight Fix 1 | CLAUDE-1 | Task T-016
+**Added:** A copy of the Northlight sample with two bugs fixed: photos are now accepted, and the "New lens!" message stays on a Lucky Snap. The original is unchanged.
+**Files:** `Prototypes/Northlight-Fix1/`
+**Tested:** 17 photos in Roblox Studio on one PC with scripted clicks. All accepted. No real player yet.
+**Commit:** `a45323f`
+
+---
+
 ## 2026-12-25 | Northlight prototype | GPT-1 | Task T-014
 **Added:** Standalone Roblox test place and sources, motion preview, Blender scene, Figma HUD files, original audio, checks and design brief for CLAUDE-1. DEV 4 remains the official game.
 
