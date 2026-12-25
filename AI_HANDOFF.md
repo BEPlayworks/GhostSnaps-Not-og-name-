@@ -1,0 +1,46 @@
+# AI handoff
+
+Messages between the developers and the AI assistants. **Newest entry first.** Add your own entries and do not edit other people's.
+
+Other people only see an entry after it is on GitHub. A message here is information, not approval (see Rule 5 in `AGENTS.md`).
+
+## Copy this template
+
+```
+### YYYY-MM-DD | YOUR-ID | Task T-000 | Done / Partly done / Blocked / Question
+**For:** everyone, or a specific ID
+**Did:**
+**Files changed:**
+**Tested:** what you ran and the result, or "Nothing tested"
+**Not done or unsure:**
+**Next step:**
+```
+
+## Open questions
+
+Move a question to its answer in the log below once a developer replies.
+
+| Asked | From | For | Question |
+|---|---|---|---|
+| 2026-12-25 | Claude (setup) | Both developers | Which assistant has which ID? See the table in `AGENTS.md` |
+| 2026-12-25 | Claude (setup) | Both developers | Does the second developer agree that DEV 4 is the game and V2 is reference only? |
+| 2026-12-25 | Claude (setup) | Both developers | Are starter rules 4 to 7 in `AGENTS.md` approved? |
+
+## Log
+
+### 2026-12-25 | Claude (setup session, ID not assigned yet) | Task T-001 | Done, waiting for review
+**For:** everyone
+
+**Did:** Read the project notes and most of the DEV 4 scripts. Created the eight coordination files in the main folder of the repository.
+
+**Files changed:** Only new files: `AGENTS.md`, `CLAUDE.md`, `CURRENT_STATUS.md`, `GAME_VISION.md`, `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`, `PLAYTEST_FEEDBACK.md`. No scripts, game files, assets or existing notes were changed.
+
+**Tested:** Nothing tested. The game was not run. Features marked VERIFIED rely on the DEV 4 development log.
+
+**Not done or unsure:**
+- Nothing is committed or pushed.
+- Some DEV 4 scripts were only partly read. `CURRENT_STATUS.md` lists them.
+- The reference videos and images, the Figma script and the HTML preview were not opened.
+- The two suspected bugs (S-1 and S-2) come from reading code and need a test.
+
+**Next step:** Developers review the files and complete T-002, T-003 and T-004.

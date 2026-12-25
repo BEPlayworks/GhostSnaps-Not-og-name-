@@ -1,0 +1,59 @@
+# Task board
+
+**Before starting:** get the latest version from GitHub, check "File locks" and "In progress", then claim your task. See Rules 1 and 2 in `AGENTS.md`.
+
+**Task numbers:** use the next free number. If two people pick the same one, the later push changes theirs.
+
+## File locks
+
+Only the lock holder may edit that file.
+
+| File | Locked by | Since | Task |
+|---|---|---|---|
+| `GhostSnaps/DEV4/GhostSnapsDEV4_GameplayPrototype.rbxl` | Free | | |
+
+## In progress
+
+| ID | Task | Owner | Started | Files or systems |
+|---|---|---|---|---|
+| | _None_ | | | |
+
+## Assigned (approved, not started)
+
+| ID | Task | Owner | Assigned by | Files or systems |
+|---|---|---|---|---|
+| | _None_ | | | |
+
+## Waiting for a developer
+
+| ID | What is needed | Who |
+|---|---|---|
+| T-002 | Review the eight coordination files, then decide whether to commit and push them | Both developers |
+| T-003 | Fill in the "Who is who" table in `AGENTS.md` | Both developers |
+| T-004 | Answer the questions at the end of `GAME_VISION.md` | Both developers |
+
+## Pending: PROPOSED, not approved
+
+Nobody has approved these. **Do not start one until a developer approves it and assigns an owner.** The order is only a suggestion.
+
+| ID | Task | Why | Changes the game file? |
+|---|---|---|---|
+| T-005 | Play arenas 3 to 6 in Studio | Untested | No, use a copy |
+| T-006 | Test two or more players in Studio | Untested | No, use a copy |
+| T-007 | Confirm suspected bugs S-1 and S-2 | Only seen in code | No, use a copy |
+| T-008 | Test real saving and rejoining | Untested. Needs a private published test place | No, but needs publishing approval |
+| T-009 | Test on a real phone and a real controller | Only simulated so far | No |
+| T-010 | Watch new players try the game without help | Never done | No |
+| T-011 | Decide how to keep scripts as separate text files, so GitHub can show and merge changes | All scripts are inside one `.rbxl` | To be decided |
+| T-012 | Remove the committed Studio `.lock` file and ignore future ones | Temporary file | No |
+| T-013 | Point `START-HERE.txt` to DEV 4, or mark it as old | It describes the V2 trial | No |
+
+S-1 and S-2 are described in `CURRENT_STATUS.md`.
+
+## Completed
+
+| ID | Task | Owner | Finished | Result |
+|---|---|---|---|---|
+| T-001 | Create the shared AI coordination files | Claude (setup session, ID not assigned yet) | 2026-12-25 | Eight files created. Not committed. Waiting for review in T-002 |
+
+Work done before this board existed is listed in `CHANGELOG.md`.

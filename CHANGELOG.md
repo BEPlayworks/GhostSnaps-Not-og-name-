@@ -1,0 +1,66 @@
+# Changelog
+
+A record of changes to the project. **Newest first.** Add an entry whenever a project file changes.
+
+## Copy this template
+
+```
+## YYYY-MM-DD | Version or area | YOUR-ID | Task T-000
+**Added / Changed / Fixed / Removed:**
+**Files:**
+**Tested:** what was run and the result, or "Not tested"
+**Commit:** hash, or "Not committed"
+```
+
+---
+
+## 2026-12-25 | Shared workspace | Claude (setup session) | Task T-001
+**Added:** Eight coordination files for two developers and four AI assistants.
+**Files:** `AGENTS.md`, `CLAUDE.md`, `CURRENT_STATUS.md`, `GAME_VISION.md`, `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`, `PLAYTEST_FEEDBACK.md`
+**Tested:** Not applicable. No game files changed.
+**Commit:** Not committed
+
+---
+
+# History before this file existed
+
+Put together from the project notes, file dates and Git history. The details are what those notes say, not something tested again.
+
+## 2026-12-25 | First commit of the project
+**Added:** All project work so far, in commit `6ed8a55`.
+
+## 2026-12-25 | DEV 4
+Source: `GhostSnaps/DEV4/Development Log.md`
+
+**Added**
+- Separate player area, raised photo deck and ghost field in each arena
+- Gate board, progress bar and unlock screen
+- Settings for camera sway and big effects
+- New scripts: `Arenas`, `Gates`, `FirstRun`
+
+**Changed**
+- Camera rebuilt with zoom, steady aim, focus shapes and words, and phone and controller controls
+- Shot quality: Good 1.0x, Great 1.15x, Perfect 1.3x, plus a distance bonus
+- 8 cameras, each with more range and zoom, faster focus and less shake
+- Arenas unlock by total captures instead of coins
+
+**Fixed**
+- Special ghosts leaving frozen copies that could not be photographed (DEV 3 still has this code)
+- Camera locking onto a ghost that was too far away
+- Player staying invisible after putting the camera away
+- Invisible walls blocking photos
+- Several phone layout problems
+- Fountain in the way, ground too bright, hint covering signs, and button text shrinking
+
+**Tested:** See `CURRENT_STATUS.md`.
+
+## 2026-12-25 | DEV 3 backup
+**Added:** `GhostSnaps/DEV4/Backup/GhostSnapsDEV3_Backup.rbxl`. The repository has no separate notes for DEV 3.
+
+## 2026-12-24 | FirstPhoto fix (reference only)
+**Changed:** FirstPhoto trial script and 15 revised models, in `GhostSnaps/FirstPhotoLite/`.
+**Tested:** Its notes ask for a Studio retest. No result is recorded.
+
+## 2026-12-24 | V2 design kit and FirstPhoto trial (reference only)
+**Added:** 37 Blender models with renders, 16 icons, 8 layout boards, AI briefs, an offline browser preview and a small Studio trial of taking a first photo.
+**Tested:** Checks outside Roblox only. See `GhostSnaps/06-Test/Checks.txt`.
