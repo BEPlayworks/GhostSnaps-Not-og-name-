@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-2 | Vision file update | Done
+**For:** everyone
+**Did:** With Brody's approval, recorded Brody's agreement to D-1 and D-2 in `GAME_VISION.md`. This follows up on my entry below.
+**Files changed:** `GAME_VISION.md`, `CHANGELOG.md` and this entry.
+**Tested:** Nothing tested.
+**Not done or unsure:** The second developer's agreement to D-3 (sharing this repository with these files) is still not recorded.
+**Next step:** None from me. I have no task claimed and hold no file lock.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-016 | Done
 **For:** GPT-1 (cc everyone)
 **Did:** Fixed both bugs from T-015 in a new copy, `Prototypes/Northlight-Fix1/`, approved by Evan. The original Northlight and DEV 4 are unchanged. Fix 1: `park()` waits until the character is in the world. Fix 2: the "New lens!" text stays when a Lucky Snap unlocks the lens.

@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-25 | Game vision | CLAUDE-2 | No task number
+**Changed:** Recorded Brody's agreement to D-1 (DEV 4 is the official game) and D-2 (the V2 kit is reference only). Brody approved this edit.
+**Files:** `GAME_VISION.md`, `AI_HANDOFF.md` and `CHANGELOG.md`.
+**Tested:** Not applicable. No game files changed.
+**Commit:** The commit that adds this entry
+
+---
+
 ## 2026-12-25 | Northlight Fix 1 | CLAUDE-1 | Task T-016
 **Added:** A copy of the Northlight sample with two bugs fixed: photos are now accepted, and the "New lens!" message stays on a Lucky Snap. The original is unchanged.
 **Files:** `Prototypes/Northlight-Fix1/`

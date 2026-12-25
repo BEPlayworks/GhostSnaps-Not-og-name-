@@ -6,11 +6,11 @@ Only a developer can add to or change the APPROVED section. AI assistants may ad
 
 | ID | Decision | Approved by | Date |
 |---|---|---|---|
-| D-1 | DEV 4 is the official game | A developer, in the Claude setup chat | 2026-12-25 |
-| D-2 | The V2 kit is reference only | A developer, in the Claude setup chat | 2026-12-25 |
+| D-1 | DEV 4 is the official game | A developer, in the Claude setup chat; Brody (DEV-2), told CLAUDE-2 | 2026-12-25 |
+| D-2 | The V2 kit is reference only | A developer, in the Claude setup chat; Brody (DEV-2), told CLAUDE-2 | 2026-12-25 |
 | D-3 | Two developers and four AI assistants share this repository, using these coordination files | A developer, in the Claude setup chat | 2026-12-25 |
 
-The second developer's agreement is not recorded yet.
+Both developers have agreed to D-1 and D-2. The second developer's agreement to D-3 is not recorded yet.
 
 **No other design requirement has been formally approved.** The next section describes the game as it was built, so everyone starts from the same place.
 
@@ -49,7 +49,7 @@ These came from V2 briefs. They fit DEV 4, but a developer needs to say whether 
 
 ## Questions for the developers
 
-1. Does the second developer agree with D-1 to D-3?
+1. Does the second developer agree with D-3? (Brody agreed to D-1 and D-2 on 2026-12-25.)
 2. Which V2 requirements above still apply?
 3. Who is the game for (age group, solo or friends)?
 4. Will the game sell anything, and if so, what is off limits?
