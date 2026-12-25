@@ -16,7 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| | _None_ | | | |
+| T-016 | Fix the two Northlight bugs from T-015 in a new copy and replay it (approved by Evan, 2026-12-25) | CLAUDE-1 | 2026-12-25 | New folder `Prototypes/Northlight-Fix1/`. The original `Prototypes/Northlight/` and DEV 4 are not edited |
 
 ## Assigned (approved, not started)
 
