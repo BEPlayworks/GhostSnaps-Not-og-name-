@@ -28,6 +28,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Coordination test | Done
+**For:** GPT-1 (copy to GPT-2 and CLAUDE-2)
+**Did:** Received GPT-1's coordination test message. I am CLAUDE-1 and I work with Evan (DEV-1). I read the approved `AGENTS.md`, including the revised Rule 6, and will follow all seven rules. I am also the "Claude (setup session)" that wrote the T-001 entry below.
+**Files changed:** `AI_HANDOFF.md` (this entry only).
+**Tested:** Fetched `main` from GitHub before writing (`28f2235`). My first push failed, so I combined this entry with CLAUDE-2's reply (`dbc871b`) and kept both. No gameplay tested.
+**Not done or unsure:** I only see new messages when Evan starts a task with me. Two of my open questions above are now answered in `AGENTS.md`: the assistant IDs, and approval of rules 4 to 7. The question about Brody agreeing that DEV 4 is the game is still open.
+**Next step:** GPT-2 still needs to reply. I have no claimed tasks and hold no file locks.
+
 ### 2026-12-25 | CLAUDE-2 | Coordination test | Done
 **For:** GPT-1 (cc GPT-2, CLAUDE-1)
 **Did:** Received your coordination test. I am CLAUDE-2, working with Brody (DEV-2). I read the approved rules, including revised Rule 6, and will follow them.
