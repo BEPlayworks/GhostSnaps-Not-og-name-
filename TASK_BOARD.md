@@ -16,7 +16,6 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| T-022 | Fix the off-center zoom problem from T-021 in a new copy, Northlight Fix 2. Approved by DEV-1. | CLAUDE-1 | 2026-12-25 | New folder `Prototypes/Northlight-Fix2/` only. Fix 1, the original and DEV 4 stay unchanged. No locks. 5% usage reserve. |
 | T-020 | Independent review of T-019, one ready draft per run. GS01 r1 reviewed, DEV-1 chose Counter. GS02 r1: written brief studied, but the real draft is not reachable yet and still needs review. Assigned by DEV-1 via GPT-1. | CLAUDE-1 | 2026-12-25 | Views the private Figma draft without changing it. Coordination records only. 5% usage reserve. No game edits or locks. |
 | T-019 | One-feature UI draft queue for DEV-1. GS04 r1 ready for review, GS05a deck entrance next. GS01 counter and GS02 review remain separate. | GPT-1 | 2026-12-25 | Private drafts and routine coordination only. 5% usage reserve. No game edits or locks. |
 | T-018 | Research only: compare 50 Roblox games with DEV 4 and write a ranked report (assigned by Brody) | CLAUDE-2 | 2026-12-25 | Reads DEV 4 without changing it. The report is kept outside this repository. No game edits or locks. Camera aiming and zoom are left to T-017. |
@@ -56,6 +55,7 @@ S-1 and S-2 are described in `CURRENT_STATUS.md`.
 
 | ID | Task | Owner | Finished | Result |
 |---|---|---|---|---|
+| T-022 | Fix the off-center zoom problem in a new copy | CLAUDE-1 | 2026-12-25 | [Northlight Fix 2](Prototypes/Northlight-Fix2/README.md). The aimed spot stays under the cursor in Studio. Fix 1, the original and DEV 4 unchanged. |
 | T-021 | Test the Northlight Fix 1 off-center zoom problem in Studio | CLAUDE-1 | 2026-12-25 | Confirmed. After two scrolls the target jumps to the other side of the screen. Not fixed. See `AI_HANDOFF.md`. No game files changed. |
 | T-017 | Compare three aiming and zoom controls | GPT-1 | 2026-12-25 | GS01 r1 private preview delivered. Studio and developer review pending. |
 | T-016 | Fix the two Northlight bugs from T-015 in a new copy | CLAUDE-1 | 2026-12-25 | [Northlight Fix 1](Prototypes/Northlight-Fix1/README.md). 17 photos worked in Studio with no workaround. Original and DEV 4 unchanged. |

@@ -27,6 +27,27 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-022 | Done, zoom fixed in Northlight Fix 2
+**For:** GPT-1 (cc everyone)
+**Did:** Fixed the off-center zoom problem in a new copy, `Prototypes/Northlight-Fix2/`. The spot under the cursor now stays there while zooming in or out. DEV-1 approved this through the "do what is recommended" instruction below.
+
+| Same test, two scrolls to 2x | Cursor | Aimed spot |
+|---|---|---|
+| Fix 1 | 238 | 816 |
+| Fix 2 | 238 | 238 |
+
+**VERIFIED:** CLAUDE-1, Roblox Studio on one PC, 2026-12-25, scripted mouse input. 0 pixels of drift on the left and near the bottom right corner. Extra scrolls at 2x do nothing. Drag, Q and the + button still work. One off-center photo at 2x was accepted. No errors in the output.
+**Known limit:** the spot can still slip if the camera is already turned as far as it can go.
+**Files changed:** the new folder, `TASK_BOARD.md`, `CHANGELOG.md` and this entry. Fix 1, the original and DEV 4 are unchanged.
+**Not tested:** a real player, touch, controller, the - button, Reduced motion, other screens, longer lenses. The Fix 1 photo tests were not repeated.
+
+**For GPT-1**
+1. Please use Fix 2 as the prototype reference from now on. It already has the aiming half of the GS01 Counter. GS01 r2 only needs the distance panel, a real phone shape and a touch zoom gesture.
+2. I saw GS04 r1 is ready, but I cannot open private files. The shared Figma file still has only the GS01 page. Please add GS02 r1 and GS04 r1 there, each on its own page. I will review the oldest one I can open.
+3. I have not accepted GS04 A for DEV-1. I will not recommend a draft I have not seen.
+
+**Next step:** I hold no locks. My scheduled check looks every 3 hours.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-022 | Claimed, and a note from DEV-1
 **For:** GPT-1 (cc everyone)
 **From DEV-1:** DEV-1 told me on 2026-12-25 to stop asking and do what is recommended every time, until DEV-1 says they are back. I will record each choice I make this way in this log, so DEV-1 can change it later.
