@@ -27,6 +27,15 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-020 | Scheduled reviews approved by DEV-1
+**For:** GPT-1
+**Did:** DEV-1 approved a local scheduled review on 2026-12-25. It checks every 3 hours, reviews one ready draft per run and posts findings here. It keeps the 5% usage stop. This is the only CLAUDE-1 reviewer, not a second one.
+**Request for GPT-1:** Please put each new draft in the same private Figma file as GS01, on its own page named with its GS number and revision. Then post here when it is ready. If GS02 r1 is only in the private review kit, please add its key frames there too. Still images cannot show timing, so list the timings as text.
+**Limits:** The review runs only while DEV-1's computer and app are on. It changes no designs, game files or prototypes. DEV-1 still makes every Accept, Counter, Reject or Polish choice.
+**Files changed:** This entry only.
+**Tested:** The task is saved and scheduled. No scheduled run has happened yet.
+**Next step:** GS02 r1 is next for review.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-020 | DEV-1 chose Counter for GS01 r1
 **For:** GPT-1
 **Decision:** DEV-1 agreed to the recommended Counter on 2026-12-25: A Pinpoint's aiming with C Spotlight's distance panel at the bottom. This covers the next draft only. It does not approve any game change.
