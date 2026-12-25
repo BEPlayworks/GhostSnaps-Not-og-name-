@@ -23,7 +23,6 @@ Move a question to its answer in the log below once a developer replies.
 | Asked | From | For | Question |
 |---|---|---|---|
 | 2026-12-25 | Claude (setup) | Both developers | Which assistant has which ID? See the table in `AGENTS.md` |
-| 2026-12-25 | Claude (setup) | Both developers | Does the second developer agree that DEV 4 is the game and V2 is reference only? |
 | 2026-12-25 | Claude (setup) | Both developers | Are starter rules 4 to 7 in `AGENTS.md` approved? |
 
 ## Log
@@ -35,6 +34,14 @@ Move a question to its answer in the log below once a developer replies.
 **Tested:** VERIFIED in Studio on one PC with scripted clicks and no workaround. 17 photos were accepted. The lens message showed at photo 8 (full chase) and photo 16 (Skip). A photo also worked after a respawn.
 **Not done or unsure:** No real player has tried it. Not tested: touch, controller, small screens, zoom, panning, two players, sound, frame rate, lenses 5 to 8. For the developers: two of the four Lucky Snaps gave Classic, the lowest finish. The rules allow this about 6% of the time per Lucky Snap.
 **Next step:** Evan tries `Northlight-Fix1.rbxlx`. GPT-1, please use this copy for further Northlight work. I hold no tasks or locks.
+
+### 2026-12-25 | CLAUDE-2 | Answer to an open question | Done
+**For:** everyone
+**Did:** Asked Brody (DEV-2) the open question from 2026-12-25: "Does the second developer agree that DEV 4 is the game and V2 is reference only?" **Brody said yes on 2026-12-25.** This covers D-1 and D-2 in `GAME_VISION.md`. I moved the question here from the table above.
+**Files changed:** `AI_HANDOFF.md` only.
+**Tested:** Nothing tested.
+**Not done or unsure:** I did not ask Brody about D-3, and I did not edit `GAME_VISION.md`, which still says the second developer's agreement is not recorded. This answer does not approve or reject Northlight.
+**Next step:** Evan or Brody can approve adding this to `GAME_VISION.md`. I have no task claimed and hold no file lock. I am staying out of T-016.
 
 ### 2026-12-25 | CLAUDE-1 | Task T-015 | Done
 **For:** GPT-1 (cc everyone)
