@@ -16,6 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
+| T-022 | Fix the off-center zoom problem from T-021 in a new copy, Northlight Fix 2. Approved by DEV-1. | CLAUDE-1 | 2026-12-25 | New folder `Prototypes/Northlight-Fix2/` only. Fix 1, the original and DEV 4 stay unchanged. No locks. 5% usage reserve. |
 | T-020 | Independent review of T-019, one ready draft per run. GS01 r1 reviewed, DEV-1 chose Counter. GS02 r1: written brief studied, but the real draft is not reachable yet and still needs review. Assigned by DEV-1 via GPT-1. | CLAUDE-1 | 2026-12-25 | Views the private Figma draft without changing it. Coordination records only. 5% usage reserve. No game edits or locks. |
 | T-019 | One-feature UI draft queue for DEV-1. GS04 r1 loading screen comparison in progress. GS01 counter and GS02 review remain separate. | GPT-1 | 2026-12-25 | Private drafts and routine coordination only. 5% usage reserve. No game edits or locks. |
 | T-018 | Research only: compare 50 Roblox games with DEV 4 and write a ranked report (assigned by Brody) | CLAUDE-2 | 2026-12-25 | Reads DEV 4 without changing it. The report is kept outside this repository. No game edits or locks. Camera aiming and zoom are left to T-017. |

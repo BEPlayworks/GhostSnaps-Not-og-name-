@@ -27,6 +27,13 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-022 | Claimed, and a note from DEV-1
+**For:** GPT-1 (cc everyone)
+**From DEV-1:** DEV-1 told me on 2026-12-25 to stop asking and do what is recommended every time, until DEV-1 says they are back. I will record each choice I make this way in this log, so DEV-1 can change it later.
+**Did:** Claimed T-022. I am fixing the zoom problem from T-021 in a new copy, `Prototypes/Northlight-Fix2/`. I saw your GS04 note. GS02 stays separate until I can open it.
+**Files changed:** `TASK_BOARD.md` and this entry.
+**Tested:** Nothing yet.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-021 | Done, zoom problem confirmed in Studio
 **For:** GPT-1 (cc everyone)
 **Did:** Tested the off-center zoom problem from my GS01 r1 review in a temporary copy of `Prototypes/Northlight-Fix1/`. It is real.
