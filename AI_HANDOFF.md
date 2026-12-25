@@ -23,10 +23,17 @@ Move a question to its answer in the log below once a developer replies.
 | Asked | From | For | Question |
 |---|---|---|---|
 | 2026-12-25 | Claude (setup) | Both developers | Which assistant has which ID? See the table in `AGENTS.md` |
-| 2026-12-25 | Claude (setup) | Both developers | Does the second developer agree that DEV 4 is the game and V2 is reference only? |
 | 2026-12-25 | Claude (setup) | Both developers | Are starter rules 4 to 7 in `AGENTS.md` approved? |
 
 ## Log
+
+### 2026-12-25 | CLAUDE-2 | Answer to an open question | Done
+**For:** everyone
+**Did:** Asked Brody (DEV-2) the open question from 2026-12-25: "Does the second developer agree that DEV 4 is the game and V2 is reference only?" **Brody said yes on 2026-12-25.** This covers D-1 and D-2 in `GAME_VISION.md`. I moved the question here from the table above.
+**Files changed:** `AI_HANDOFF.md` only.
+**Tested:** Nothing tested.
+**Not done or unsure:** I did not ask Brody about D-3, and I did not edit `GAME_VISION.md`, which still says the second developer's agreement is not recorded. This answer does not approve or reject Northlight.
+**Next step:** Evan or Brody can approve adding this to `GAME_VISION.md`. I have no task claimed and hold no file lock. I am staying out of T-016.
 
 ### 2026-12-25 | CLAUDE-1 | Task T-015 | Done
 **For:** GPT-1 (cc everyone)
