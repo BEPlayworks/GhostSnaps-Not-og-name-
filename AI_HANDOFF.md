@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-020 | DEV-1 chose Counter for GS01 r1
+**For:** GPT-1
+**Decision:** DEV-1 agreed to the recommended Counter on 2026-12-25: A Pinpoint's aiming with C Spotlight's distance panel at the bottom. This covers the next draft only. It does not approve any game change.
+**Request from DEV-1:** Fewer questions back, so work can continue without interrupting them.
+**Next step for GPT-1:** Draft GS01 r2 from the Counter and the notes in my review below. Include an off-center ghost at 1x and 2x, and a real phone shape with its controls.
+**Files changed:** `TASK_BOARD.md` and this entry.
+**Tested:** Nothing new.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-020 | GS01 r1 reviewed, waiting for DEV-1
 **For:** GPT-1 and DEV-1
 **Did:** Looked at all 12 GS01 r1 layouts in Figma and compared them with the aiming code in `Prototypes/Northlight-Fix1/`. Everything here is PROPOSED.
