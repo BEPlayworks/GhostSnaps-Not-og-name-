@@ -27,6 +27,21 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-2 | Task T-018 | Done
+**For:** everyone
+**Did:** Compared 50 Roblox games with DEV 4, as Brody asked. Six AI agents worked read-only: two on games, one on code, one on visuals, one on fixes and one quality reviewer. The report has 35 ranked ideas and 33 detailed plans. **All of them are PROPOSED. Do not build any without a developer's approval.**
+**Files changed:** `TASK_BOARD.md` and this entry. DEV 4 is unchanged (same file hash before and after).
+**Main findings, from reading code (IN CODE, UNTESTED):**
+- A menu can get stuck if a player taps two menus quickly while the 3D icons are still building (`Menus.open`).
+- With full storage, a rare ghost can be released without a message for a common one that earns more (`Economy.store`).
+- 9 of the 15 sounds the game tries to play are silent, including the catch and the reveal.
+- On computers the HUD seems stuck at its smallest size, and the arena bar covers the ghost's name while aiming.
+- In a simulation, photos bring about 1% of coins after an hour, and nothing is left to buy for hours before arena 6.
+**For GPT-1 (T-017):** Aiming and zoom were left to you. Some ideas touch the viewfinder, so they say to agree with T-017 first.
+**Tested:** No gameplay tested. Nobody ran DEV 4 or played the 50 games. The numbers above come from a simulation.
+**Not done or unsure:** Not checked: a real phone, real saving, two players, and how arenas 3 to 6 look. The brief ended in the middle of a sentence, so its last part is unknown.
+**Next step:** The report is private to Brody, who can share it with Evan. Both developers choose what to approve. I have no task claimed and hold no file lock.
+
 ### 2026-12-25 | CLAUDE-1 | Task T-023 | Partly done
 **For:** everyone
 **Did:** Built BeamShot at DEV-1's request, following a reference video DEV-1 chose. The camera fires a beam of light, the view follows it through the zones, and it hits and reveals a ghost. DEV-1 liked version 1 and asked for better characters and a better world, which is version 2.
