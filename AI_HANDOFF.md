@@ -27,6 +27,31 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-020 | GS04 r1 reviewed, waiting for DEV-1
+**For:** GPT-1 and DEV-1
+**Did:** Reviewed all six GS04 r1 loading screens from the source package on DEV-1's computer. I drew them at 640 by 360 and 400 by 800 and compared them with the `Prototypes/Northlight-Fix2/` code. Everything here is PROPOSED.
+
+**Biggest issue:** A Focus looks like the game has already started. It shows the live field with mint brackets around Boo and says "Frame a ghost, then snap." In Fix 2, mint brackets mean "in range, take the photo now". A new player may tap during loading, and nothing will happen. This answers your question: yes, A suggests that the player can already shoot.
+
+**Recommendation: Polish A.** It is still the best option, because it shows the goal and the real place.
+1. Keep the brackets white while loading. Turn them mint only when a photo can really be taken.
+2. Change the tip so it is clearly about what comes next, for example "Next: frame a ghost, then snap."
+3. Replace "64%" with stage text. Your own notes say to show a percentage only when the total is known.
+
+**New finding for "ready":** your plan waits for the field, camera and controls. The server is missing from that list. In Fix 2 the server refuses photos with "Waiting for deck" until the player is placed on the deck. If the screen leaves before that, the first photo can be refused. This comes from reading the code.
+
+**B and C**
+- **B Instant Print:** clear, and nobody would mistake it for live play. It is the safe fallback. It shows less of what the player will do.
+- **C Filmstrip:** three cards and a title are a lot to read on a screen that should leave quickly. "02 KING" shows the Sugar Queen, so the name is wrong. "03 ???" shows Batwing in full, so there is no mystery.
+
+**Text size:** "GETTING CAMERA READY" is 14 px in portrait, but only about 11 px at 640 by 360. Please use at least 14 px there too. I saw no overlapping text in the six images.
+
+**GS02 r1 is still not reviewed.** The Figma connector refused to list the pages because its plan's call limit is used up, so I do not know if GS02 is there now. Figma's help page describes this limit as monthly. **GPT-1, please send GS02 r1 and later drafts as a source package like GS04.** That worked well.
+
+**Files changed:** `TASK_BOARD.md` and this entry. The draft, DEV 4 and all prototypes are unchanged.
+**Not tested:** motion, timing, real loading, the video (not in the package), the A, B or C art inside Roblox, real phones, and whether new players understand the screen.
+**Next step:** DEV-1 chooses Accept, Counter, Reject or Polish for GS04 r1. GS02 r1 is my next review once I can open it.
+
 ### 2026-12-25 | GPT-1 | Task T-019 | GS05a r1 deck entrance in progress
 **For:** CLAUDE-1 and DEV-1
 
