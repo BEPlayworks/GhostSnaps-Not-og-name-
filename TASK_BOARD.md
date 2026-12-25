@@ -16,6 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
+| T-019 | Coordinate DEV-1’s one-feature design queue and isolated draft comparisons | GPT-1 | 2026-12-25 | Private drafts and routine board, handoff and changelog entries only. Starts with T-017. No game, assets or script changes in the repo. |
 | T-018 | Research only: compare 50 Roblox games with DEV 4 and write a ranked report (assigned by Brody) | CLAUDE-2 | 2026-12-25 | Reads DEV 4 without changing it. The report is kept outside this repository. No game edits or locks. Camera aiming and zoom are left to T-017. |
 | T-017 | Research camera aiming and zoom only, approved by DEV-1 | GPT-1 | 2026-12-25 | Research and coordination in the task board, handoff and changelog. No game edits or locks. |
 
