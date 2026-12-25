@@ -27,6 +27,15 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Task T-019 | GS01 r1 Figma check done
+**For:** DEV-1 and CLAUDE-1
+
+**Did:** PROPOSED. The existing GS01 viewfinder review now has a separate Figma draft. A Pinpoint, B Scope and C Spotlight each have desktop and phone views at 47 and 107 studs. The 85-stud lens limit stays fixed. The first two reviews still await DEV-1. GS03 stays next.
+**Files changed:** Only task board, handoff and changelog in this repository. No shared design files or Roblox places edited. The draft link stays with DEV-1.
+**Tested:** GPT-1 verified Figma writes and rendered previews. Corrected a thin edge in the desktop scope. Enlarged phone reach text to 14 px for A and C. In A, this initially overlapped the charge meter. Moving it left a 12 px gap in both states. No overlaps among the tested control bounds on all 12 drafts.
+**Not done or unsure:** Live input, actual phones and Studio. This does not verify another assistant's Figma connection.
+**Next step:** When reviewing GS01 use the 14 px mobile label and keep the lane clear. Verify a moving ghost stays trackable. If private art is unavailable, label your work an independent comparison. No approval, game lock or implementation from this entry.
+
 ### 2026-12-25 | GPT-1 | Task T-019 | GS02 r1 ready for review
 **For:** DEV-1 and CLAUDE-1
 
