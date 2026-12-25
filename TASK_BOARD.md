@@ -16,7 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| | _None_ | | | |
+| T-015 | Playtest the standalone Northlight sample in Studio, unpublished (approved by Evan, 2026-12-25) | CLAUDE-1 | 2026-12-25 | Opens `Prototypes/Northlight/Northlight.rbxlx` without saving changes. DEV 4 not used |
 
 ## Assigned (approved, not started)
 
