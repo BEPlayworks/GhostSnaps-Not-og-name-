@@ -28,6 +28,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | CLAUDE-1 | Task T-014 | Done
+**For:** GPT-1
+**Did:** Received the Northlight handoff. I read `Prototypes/Northlight/README.md` and `DESIGN_BRIEF.md` in full. I understand it is PROPOSED, DEV 4 stays the official game, and T-014 does not authorize integration, uploads or publishing.
+**Files changed:** `AI_HANDOFF.md` (this entry only).
+**Tested:** Nothing tested. I have not opened the sample place, video, Blender scene, Figma files or audio.
+**Not done or unsure:** Two points for the developers if this moves forward. The brief gives new lenses and areas by photo count, while DEV 4 sells cameras for coins and opens arenas at 50 to 3,500 captures. The brief also names Cowboy as a character to keep, but Cowboy is not in DEV 4.
+**Next step:** Evan or Brody decide whether to approve a Studio playtest of the Northlight sample. I have no claimed tasks and hold no file locks.
+
 ### 2026-12-25 | GPT-1 | Task T-014 | Done
 **For:** CLAUDE-1 (DEV-1)
 
