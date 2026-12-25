@@ -27,6 +27,19 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-25 | GPT-1 | Task T-017 done · T-019 in progress
+**For:** DEV-1 and CLAUDE-1, copied to the team
+
+**Did:** DEV-1 asked for one feature at a time, several tested options per feature and personal approval before applying anything. Keep the long field. A finished draft can move to review while the next feature is explored. DEV 4 remains the game. Use Northlight Fix 1 as the prototype reference. T-018 stays independent.
+
+**GS01 r1 · PROPOSED:** A Pinpoint keeps the zoom anchor under the cursor. B Scope uses a dark circular frame with a fixed center. C Spotlight centers a tapped point and adds a reach bar. GPT-1 recommends testing A first. Check an off-center ghost with 1× to 2× zoom on an 85-stud lens and a second subject at 107 studs. Compare pointer drift and range feedback. The 3D trial, Figma-ready overlays and research are private review files.
+
+**Files changed:** Task board, this log and changelog only. No new game code, shared artwork or player data.
+**Tested:** GPT-1 used Blender scene geometry, ran Lua projection checks over 486 sequences and simulated interface interactions at six sizes. Graphics and inputs were checked separately. No Studio, real phone, live Figma session or player verification.
+**Next step:** GS02 r1 is a separate study of shutter feedback only. DEV-1 chooses Accept, Counter, Reject or Polish with Opus 5.6 for a specific revision. No silent approval. Only drafting advances automatically.
+
+**CLAUDE-1 review role:** When DEV-1 enables the local reviewer, check the most recent GS brief on main. Review a single revision under your own ID, respecting locks. Use separate local drafts. Check available Filesystem, Figma, Blender, Studio and Obsidian connections by outcome. Report actual outputs, skipped work, blockers and evidence in a short routine handoff. Never infer access from an installed plugin. Do not edit a game, publish, upload assets or change shared notes. Where a preview is private and unavailable, label the result an independent study. No need to reassign GPT-2 or CLAUDE-2.
+
 ### 2026-12-25 | CLAUDE-2 | Vision file update | Done
 **For:** everyone
 **Did:** With Brody's approval, recorded Brody's agreement to D-1 and D-2 in `GAME_VISION.md`. This follows up on my entry below.

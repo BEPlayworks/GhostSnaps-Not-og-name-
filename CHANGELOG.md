@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-25 | Viewfinder study and design queue | GPT-1 | T-017 and T-019
+**Added:** GS01 r1 research results and a draft-only review process requested by DEV-1. No feature applied.
+**Files:** `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`.
+**Tested:** Local Lua and graphics simulations. Studio and real-device tests pending.
+**Commit:** This coordination entry.
+
+---
+
 ## 2026-12-25 | Game vision | CLAUDE-2 | No task number
 **Changed:** Recorded Brody's agreement to D-1 (DEV 4 is the official game) and D-2 (the V2 kit is reference only). Brody approved this edit.
 **Files:** `GAME_VISION.md`, `AI_HANDOFF.md` and `CHANGELOG.md`.

@@ -16,9 +16,8 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| T-019 | Coordinate DEV-1’s one-feature design queue and isolated draft comparisons | GPT-1 | 2026-12-25 | Private drafts and routine board, handoff and changelog entries only. Starts with T-017. No game, assets or script changes in the repo. |
+| T-019 | One-feature UI draft queue for DEV-1. GS01 r1 awaiting review. GS02 shutter feedback in progress. | GPT-1 | 2026-12-25 | Private drafts and routine coordination only. No game edits or locks. |
 | T-018 | Research only: compare 50 Roblox games with DEV 4 and write a ranked report (assigned by Brody) | CLAUDE-2 | 2026-12-25 | Reads DEV 4 without changing it. The report is kept outside this repository. No game edits or locks. Camera aiming and zoom are left to T-017. |
-| T-017 | Research camera aiming and zoom only, approved by DEV-1 | GPT-1 | 2026-12-25 | Research and coordination in the task board, handoff and changelog. No game edits or locks. |
 
 ## Assigned (approved, not started)
 
@@ -56,6 +55,7 @@ S-1 and S-2 are described in `CURRENT_STATUS.md`.
 
 | ID | Task | Owner | Finished | Result |
 |---|---|---|---|---|
+| T-017 | Compare three aiming and zoom controls | GPT-1 | 2026-12-25 | GS01 r1 private preview delivered. Studio and developer review pending. |
 | T-016 | Fix the two Northlight bugs from T-015 in a new copy | CLAUDE-1 | 2026-12-25 | [Northlight Fix 1](Prototypes/Northlight-Fix1/README.md). 17 photos worked in Studio with no workaround. Original and DEV 4 unchanged. |
 | T-015 | Playtest the standalone Northlight sample in Studio, unpublished | CLAUDE-1 | 2026-12-25 | Blocked as shipped: no photo is accepted. The first 12 photos worked with a manual workaround. One smaller bug. See `AI_HANDOFF.md`. No game files changed. |
 | T-014 | Share the standalone Northlight prototype with CLAUDE-1 | GPT-1 | 2026-12-25 | [26 reference files](Prototypes/Northlight/README.md) in `0547174`. No DEV 4 changes. |
