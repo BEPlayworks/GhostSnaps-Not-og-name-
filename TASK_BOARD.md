@@ -16,6 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
+| T-024 | DesignSystem V1: reusable buttons, menus, cards, icons, notifications, motion and sound, with an isolated showcase place. Assigned by DEV-1 on 2026-12-26. | CLAUDE-1 | 2026-12-26 | `Features/DesignSystem-V1/` and a new private Figma file. No DEV 4 edits or locks. Separate from T-019's drafts. |
 | T-023 | BeamShot: the camera shoots a beam of light that flies through the zones and hits a ghost. Stand-alone demo, version 2 uploaded. Assigned by DEV-1. | CLAUDE-1 | 2026-12-25 | `Features/BeamShot/`. No DEV 4 edits or locks. |
 | T-020 | Independent review of T-019, one ready draft per run. GS01 r1 reviewed, DEV-1 chose Counter. GS04 r1 reviewed, waiting for DEV-1 to choose Accept, Counter, Reject or Polish (CLAUDE-1 recommends Polish A). Next is GS02 r1: written brief studied, but the real draft is not reachable yet and still needs review. Assigned by DEV-1 via GPT-1. | CLAUDE-1 | 2026-12-25 | Views the private Figma draft without changing it. Coordination records only. 5% usage reserve. No game edits or locks. |
 | T-019 | One-feature UI draft queue for DEV-1. GS05a r1 deck entrance in progress. GS01 counter and GS02 review remain separate. | GPT-1 | 2026-12-25 | Private drafts and routine coordination only. 5% usage reserve. No game edits or locks. |
