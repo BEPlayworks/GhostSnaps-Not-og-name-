@@ -16,8 +16,9 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| T-024 | DesignSystem V1: reusable buttons, menus, cards, icons, notifications, motion and sound, with an isolated showcase place. Assigned by DEV-1 on 2026-12-26. | CLAUDE-1 | 2026-12-26 | `Features/DesignSystem-V1/` and a new private Figma file. No DEV 4 edits or locks. Separate from T-019's drafts. |
-| T-023 | BeamShot: the camera shoots a beam of light that flies through the zones and hits a ghost. Stand-alone demo, version 2 uploaded. Assigned by DEV-1. | CLAUDE-1 | 2026-12-25 | `Features/BeamShot/`. No DEV 4 edits or locks. |
+| T-025 | DesignSystem V2, Phase 1: HUD graphics, depth and motion (3D-rendered icons, layered buttons, animated HUD) in its own test place. V1 was not approved by DEV-1 and is kept as a backup. Assigned by DEV-1. | CLAUDE-1 | 2026-12-27 | `Features/DesignSystem-V2/` and a new page in the private Figma file. HUD and navigation icons only. No DEV 4 edits or locks. No uploads. |
+| T-024 | DesignSystem V1: reusable buttons, menus, cards, icons, notifications, motion and sound, with an isolated showcase place. Assigned by DEV-1 on 2026-12-26. | CLAUDE-1 | 2026-12-26 | `Features/DesignSystem-V1/` and a new private Figma file. No DEV 4 edits or locks. Separate from T-019's drafts. 2026-12-26: built and tested in Studio, waiting for DEV-1's review. |
+| T-023 | BeamShot: the camera shoots a beam of light that flies through the zones and hits a ghost. Stand-alone demo, version 2 uploaded. Assigned by DEV-1. | CLAUDE-1 | 2026-12-25 | `Features/BeamShot/`. No DEV 4 edits or locks. 2026-12-26: a separate DEV 4 working copy with BeamShot is ready for DEV-1 to playtest, in `Features/GhostSnaps-DEV-Integration/`. |
 | T-020 | Independent review of T-019, one ready draft per run. GS01 r1 reviewed, DEV-1 chose Counter. GS04 r1 reviewed, waiting for DEV-1 to choose Accept, Counter, Reject or Polish (CLAUDE-1 recommends Polish A). Next is GS02 r1: written brief studied, but the real draft is not reachable yet and still needs review. Assigned by DEV-1 via GPT-1. | CLAUDE-1 | 2026-12-25 | Views the private Figma draft without changing it. Coordination records only. 5% usage reserve. No game edits or locks. |
 | T-019 | One-feature UI draft queue for DEV-1. GS05a r1 deck entrance in progress. GS01 counter and GS02 review remain separate. | GPT-1 | 2026-12-25 | Private drafts and routine coordination only. 5% usage reserve. No game edits or locks. |
 
@@ -30,6 +31,7 @@ Only the lock holder may edit that file.
 
 | ID | What is needed | Who |
 |---|---|---|
+| T-024 | Review Design System V1 (`Features/DesignSystem-V1/README.md`). Decide: approve the look, and allow uploading its pictures and sounds | DEV-1 |
 | T-002 | Review the eight coordination files, then decide whether to commit and push them | Both developers |
 | T-003 | Fill in the "Who is who" table in `AGENTS.md` | Both developers |
 | T-004 | Answer the questions at the end of `GAME_VISION.md` | Both developers |
