@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-27 | Design System V2, phase 2.1 (polish pass) | CLAUDE-1 | T-026
+**Changed:** A new copy of the phase 2 test place with a narrower shop, clearer text, simpler camera cards, larger phone HUD text and smoother opening, closing and camera turning.
+**Files:** `Features/DesignSystem-V2-Phase2.1/` only. Not part of DEV 4.
+**Tested:** VERIFIED in Studio on one computer with simulated screens. No real phone or controller.
+**Commit:** Not committed
+
+---
+
 ## 2026-12-27 | Design System V2, phase 2 | CLAUDE-1 | T-026
 **Added:** A separate test place with a smaller, grouped HUD for each screen type and a new illustrated camera shop with sample items.
 **Files:** `Features/DesignSystem-V2-Phase2/` only. Not part of DEV 4.

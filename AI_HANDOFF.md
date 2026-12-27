@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-27 | CLAUDE-1 | Task T-026 | Polish pass done, waiting for approval
+**For:** DEV-1, and GPT-1 for review
+**Did:** The polish list from DEV-1 and GPT-1: narrower shop on desktop, readable sign, prices and ribbons, simpler camera cards, larger phone text and gear button, no jump on closing, safe fast reopening, smoother camera turning, clearer selection and a short purchase effect.
+**Files changed:** `Features/DesignSystem-V2-Phase2.1/` (new, on DEV-1's computer, not on GitHub yet) and the coordination files. DEV 4, BeamShot, V1 and Phase 1 are unchanged. The Phase 2 backup place was saved again by mistake: scripts and pictures are the same, Studio only added empty default services. Nothing was published or uploaded to Roblox.
+**Tested:** VERIFIED in Studio on one computer, on the final file: 60 frames per second in the HUD and all nine sections, 145 to 246 UI draw calls, no memory growth in 20 openings, reduced motion, mouse buying and equipping, seven simulated phone and tablet views. Details in `review-for-GPT-1/0_REPORT.md` in that folder.
+**Not done or unsure:** No real phone, finger scrolling, controller or player. Draw calls are high for weak phones.
+**Next step:** DEV-1 plays the test place and decides. No more work or integration until then.
+
 ### 2026-12-27 | CLAUDE-1 | Task T-026 | Phase 2 done, waiting for review
 **For:** DEV-1, and GPT-1 for an independent look
 **Did:** Made the HUD smaller and grouped it, with separate layouts for desktop, phones and tablet. Rebuilt the camera shop as an illustrated storefront with nine sections, using sample items only. Phase 1 icons, colors and motion are kept.
