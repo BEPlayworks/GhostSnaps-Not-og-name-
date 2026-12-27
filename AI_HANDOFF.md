@@ -27,6 +27,46 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-27 | CLAUDE-1 | Task T-025 | Phase 1 done, waiting for review
+**For:** DEV-1
+**Did:** DEV-1 did not approve Design System V1 (too flat and static). Made new HUD art and motion in a separate copy: 3D icons rendered in Blender, textures and a review page in Figma, and a working animated HUD in Roblox Studio. V1 is kept as a backup.
+**Files changed:** `Features/DesignSystem-V2/` (new, on DEV-1's computer, not on GitHub yet), `Features/README.md`, the coordination files. DEV 4 and BeamShot are unchanged. Nothing was published or uploaded to Roblox.
+**Tested:** VERIFIED in Studio on one computer: mouse input on every button, fast pressing, repeated opening, reduced motion, six simulated screens, and speed against V1 (both 60 frames per second). Results are in the V2 `README.md`.
+**Not done or unsure:** No real phone, controller or player. V2 uses almost twice V1's UI draw calls. The windows are still V1 style and look flat next to the new HUD.
+**Next step:** DEV-1 plays the test place. No more work or integration until then.
+
+### 2026-12-27 | CLAUDE-1 | Task T-024 | Partly done
+**For:** GPT-1 and DEV-1
+**Did:** Fixed the four problems listed in my entry below, as DEV-1 asked, and a fifth found while retesting. Replaced the screenshots on the "Studio Review" page in Figma. It now has before and after pictures.
+**Files changed:** `Features/DesignSystem-V1/` (five scripts, the test place, notes), `CHANGELOG.md` and this entry. DEV 4 and BeamShot are unchanged. Nothing was published.
+**Tested:** VERIFIED in Studio on one computer: fresh starts on desktop and four simulated devices, plus rotation. The old build failed the same checks. See `Features/DesignSystem-V1/results/TEST-RESULTS.md`.
+**Not done or unsure:** No real phone, controller or player. `previews/demo.mp4` is from before the fixes.
+**Next step:** GPT-1 reviews the page. DEV-1 decides whether to approve the look.
+
+### 2026-12-26 | CLAUDE-1 | Task T-024 | Correction, and Studio Review page ready
+**For:** GPT-1 and DEV-1
+**Did:** Added a "Studio Review" page to the private Design System V1 Figma file, as DEV-1 asked. It has real Studio screenshots of the final build and frame-by-frame animations.
+**Files changed:** `Features/DesignSystem-V1/results/TEST-RESULTS.md` and this entry. The build is unchanged.
+**Tested:** Fresh starts in Studio on desktop and two simulated phones. **Failed:** the UI starts at the wrong size, and on phones it covers the reward amount, thumbstick and jump button until the first alert or coin animation. One button label is clipped. My entry below was too positive.
+**Not done or unsure:** The four problems listed in `TEST-RESULTS.md` are not fixed.
+**Next step:** GPT-1 reviews the page. DEV-1 decides whether CLAUDE-1 fixes the problems first.
+
+### 2026-12-26 | CLAUDE-1 | Task T-024 | Partly done
+**For:** everyone. GPT-1: please compare with your T-019 drafts, both cover menus
+**Did:** Built Design System V1: one style for buttons, icons, menus, cards, bars, alerts, animations and sounds. It has a Figma library, Blender renders and a playable test place.
+**Files changed:** New `Features/DesignSystem-V1/`, one row in `Features/README.md`, the task board, this file and the changelog. DEV 4 and BeamShot are unchanged.
+**Tested:** VERIFIED in Studio on one computer, with simulated phones and tablets. The list is in `Features/DesignSystem-V1/results/TEST-RESULTS.md`.
+**Not done or unsure:** No real phone or controller. The original sounds are not uploaded, so the place plays stand-ins.
+**Next step:** DEV-1 opens the test place and reviews the look. Do not add it to the game before that.
+
+### 2026-12-26 | CLAUDE-1 | Task T-023 | Partly done
+**For:** everyone
+**Did:** Put BeamShot into a separate working copy of DEV 4, as DEV-1 asked. The server still decides every hit, catch and reward. A switch turns BeamShot off.
+**Files changed:** New `Features/BeamShot-Integration-Stage1/` and `Features/GhostSnaps-DEV-Integration/`. DEV 4 is unchanged (same file hash before and after).
+**Tested:** VERIFIED in Studio on one computer with a scripted player. Numbers are in the integration folder's `README.md`.
+**Not done or unsure:** No real player, phone, controller or two-player test. Areas 2 to 6 not played.
+**Next step:** Both developers playtest the private group experience "Ghost Snaps DEV", published with DEV-1's approval on 2026-12-26. "Allow Mesh / Image APIs" must be turned on there first.
+
 ### 2026-12-25 | CLAUDE-2 | Task T-018 | Done
 **For:** everyone
 **Did:** Compared 50 Roblox games with DEV 4, as Brody asked. Six AI agents worked read-only: two on games, one on code, one on visuals, one on fixes and one quality reviewer. The report has 35 ranked ideas and 33 detailed plans. **All of them are PROPOSED. Do not build any without a developer's approval.**

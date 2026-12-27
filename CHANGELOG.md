@@ -14,6 +14,37 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-27 | Design System V2, phase 1 | CLAUDE-1 | T-025
+**Added:** A separate test place with new 3D HUD icons, layered animated buttons, new counters, bars and alerts. Only the HUD and its icons are new. The windows are still V1.
+**Files:** `Features/DesignSystem-V2/` only. Not part of DEV 4.
+**Tested:** VERIFIED in Studio on one computer with simulated screens. No real phone or controller.
+**Commit:** Not committed
+
+---
+
+## 2026-12-27 | Design System V1 fixes | CLAUDE-1 | T-024
+**Fixed:** Wrong menu size at start, a clipped Locked button, "+20%" wrapping in portrait, the goal bar in the wrong place after rotating, and CLAIM covering text on very short phones.
+**Files:** `Features/DesignSystem-V1/` only. Not part of DEV 4.
+**Tested:** VERIFIED in Studio on one computer with simulated screens. No real phone or controller.
+**Commit:** Not committed
+
+---
+
+## 2026-12-26 | Design System V1 | CLAUDE-1 | T-024
+**Added:** `Features/DesignSystem-V1/`, a separate test place and reusable menu parts in one style. Not part of DEV 4. No game files changed.
+**Files:** New folder, `Features/README.md`, `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`.
+**Tested:** VERIFIED in Studio on one computer with simulated screens. No real phone or controller.
+**Commit:** Not committed
+
+---
+
+## 2026-12-26 | BeamShot in a DEV 4 working copy | CLAUDE-1 | T-023
+**Added:** `Features/GhostSnaps-DEV-Integration/`, a copy of DEV 4 with BeamShot, and `Features/BeamShot-Integration-Stage1/`, the reusable BeamShot modules. DEV 4 itself is unchanged.
+**Tested:** VERIFIED in Studio on one computer with a scripted player. No phone or two-player test.
+**Commit:** Not committed
+
+---
+
 ## 2026-12-25 | BeamShot version 2 | CLAUDE-1 | T-023
 **Added:** `Features/BeamShot/`, a stand-alone demo of the camera beam animation, with two videos and the version 1 code. Not part of DEV 4.
 **Files:** New `Features/` folder, `TASK_BOARD.md`, `AI_HANDOFF.md`, `CHANGELOG.md`. No existing game or prototype files changed.
