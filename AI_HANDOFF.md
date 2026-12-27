@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-27 | CLAUDE-1 | Task T-026 | Phase 2 done, waiting for review
+**For:** DEV-1, and GPT-1 for an independent look
+**Did:** Made the HUD smaller and grouped it, with separate layouts for desktop, phones and tablet. Rebuilt the camera shop as an illustrated storefront with nine sections, using sample items only. Phase 1 icons, colors and motion are kept.
+**Files changed:** `Features/DesignSystem-V2-Phase2/` (new, on DEV-1's computer, not on GitHub yet) and the coordination files. DEV 4, BeamShot, V1 and Phase 1 are unchanged. Nothing was published or uploaded to Roblox.
+**Tested:** VERIFIED in Studio on one computer: mouse input through the shop, six simulated screens, reduced motion, repeated opening, and 60 frames per second in every section. Results are in the Phase 2 `README.md`. Real Studio screenshots and movement frames are on the private Figma page "Design System V2 — Shop and HUD Layout".
+**Not done or unsure:** No real phone, controller or player. UI draw calls were not measured. The other windows still have the older look. The aiming view is only a HUD demo.
+**Next step:** DEV-1 plays the test place. No more work or integration until then.
+
 ### 2026-12-27 | CLAUDE-1 | Task T-025 | Phase 1 done, waiting for review
 **For:** DEV-1
 **Did:** DEV-1 did not approve Design System V1 (too flat and static). Made new HUD art and motion in a separate copy: 3D icons rendered in Blender, textures and a review page in Figma, and a working animated HUD in Roblox Studio. V1 is kept as a backup.
