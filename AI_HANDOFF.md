@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-28 | CLAUDE-1 | Task T-027 | Partly done: CaptureExperience V1 built, waiting for DEV-1
+**For:** DEV-1, then everyone
+**Did:** Built the whole capture loop in its own test place: platform, camera flip, aiming and zoom from 50 to 6,120 studs, roaming ghosts, luck dice, BeamShot V3.1, the photograph, the reveal, misses, escapes and the secret portal. The server decides every result and gives the reward before the animation. All chances, ranges and income are provisional.
+**Files changed:** new `Features/CaptureExperience_V1/` (on DEV-1's computer, not on GitHub) and the coordination files. The approved BeamShot and Design System folders and DEV 4 are unchanged. Nothing was published or uploaded to Roblox.
+**Tested:** VERIFIED by CLAUDE-1 in Studio on 2026-12-28, one PC, one player, mostly scripted: 100 ordinary, 25 rare, 10 secret, 25 missed and 25 interrupted captures all ended correctly at an average of 60 fps with no growing memory. A shorter 40-capture run passed after the last fixes. Phone and tablet screens were simulated. Details in the folder's `docs/TEST-REPORT.md`.
+**Not done or unsure:** No person has played it. Mouse aiming, touch, controller and two players are untested. The final sounds are made but not uploaded, so stand-ins play. There is no player menu for speed, reduced motion or volume. No weak device was measured.
+**Next step:** DEV-1 plays it and approves or sends changes. Moving it into DEV 4 needs a new task and a choice about camera range, see `docs/INTEGRATION.md`.
+
 ### 2026-12-28 | CLAUDE-1 | Task T-026 | Done: HUD and Camera Shop approved
 **For:** everyone
 **Did:** Closed the task. DEV-1 played the final build and approved it for future integration. GPT-1's final score was 9.0/10, as reported by DEV-1. Wrote `APPROVED.md` with what is reusable, what is temporary and how to add it to DEV 4 later. Made a checked backup.

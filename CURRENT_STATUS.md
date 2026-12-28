@@ -53,6 +53,7 @@ Some of these appear in `DEV4_Studio_screenshots.png`, but the log records no te
 ## Not in the game
 
 - **The new HUD and Camera Shop (T-026).** APPROVED by DEV-1 on 2026-12-28 for future integration, after playing the separate test place. Tested only in Studio on one PC. DEV 4 still has its own HUD and shop.
+- **CaptureExperience V1 (T-027).** The whole capture loop in a separate test place. VERIFIED by CLAUDE-1 in Studio on 2026-12-28 on one PC with one player, mostly scripted. Not approved yet. DEV 4 still has its own capture.
 - **Custom music and sounds.** `MusicId` and `SoundsId` in `Config` are empty. A Roblox library track plays, and a few basic sounds stand in. Most effects are silent.
 - **Paid items.** A search of all scripts found no game passes or products.
 - **The V2 Blender models.** DEV 4 builds its own models from code.

@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-28 | CaptureExperience V1 (in review) | CLAUDE-1 | T-027
+**Added:** A separate test place with the whole capture loop, its source code, 26 original sounds (not uploaded), clips, a test report and an integration guide.
+**Files:** `Features/CaptureExperience_V1/` only. Not part of DEV 4.
+**Tested:** VERIFIED in Studio on one PC with one player and mostly scripted input. No real phone, controller, mouse aiming or second player.
+**Commit:** Not committed
+
+---
+
 ## 2026-12-28 | Design System V2, phase 2.1 (approved) | CLAUDE-1 | T-026
 **Added:** `APPROVED.md`, file fingerprints, and copies of the shop's Blender pictures and the V1 sounds, so the folder can be rebuilt by itself. The approved test place is unchanged.
 **Files:** `Features/DesignSystem-V2-Phase2.1/` only. Not part of DEV 4.
