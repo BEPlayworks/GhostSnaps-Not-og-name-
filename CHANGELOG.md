@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-28 | Design System V2, phase 2.1 (approved) | CLAUDE-1 | T-026
+**Added:** `APPROVED.md`, file fingerprints, and copies of the shop's Blender pictures and the V1 sounds, so the folder can be rebuilt by itself. The approved test place is unchanged.
+**Files:** `Features/DesignSystem-V2-Phase2.1/` only. Not part of DEV 4.
+**Tested:** A rebuild from the backup matches the approved file exactly. No game tests were run.
+**Commit:** Not committed
+
+---
+
 ## 2026-12-27 | Design System V2, phase 2.1 (polish pass) | CLAUDE-1 | T-026
 **Changed:** A new copy of the phase 2 test place with a narrower shop, clearer text, simpler camera cards, larger phone HUD text and smoother opening, closing and camera turning.
 **Files:** `Features/DesignSystem-V2-Phase2.1/` only. Not part of DEV 4.
