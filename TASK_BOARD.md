@@ -16,7 +16,6 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
-| T-026 | DesignSystem V2, Phase 2: HUD organization for each screen size, and a full visual redesign of the camera shop, in its own test place. Assigned by DEV-1. | CLAUDE-1 | 2026-12-27 | `Features/DesignSystem-V2-Phase2/` and a new page in the private Figma file. V1 and Phase 1 stay unchanged. No DEV 4 edits or locks. No uploads. 2026-12-27: built and tested in Studio, reviewed by DEV-1 and GPT-1 (polish before approval). Polish pass finished in a new copy, `Features/DesignSystem-V2-Phase2.1/`, and tested in Studio. Waiting for DEV-1's approval. Phase 2 stays as the backup. |
 | T-025 | DesignSystem V2, Phase 1: HUD graphics, depth and motion (3D-rendered icons, layered buttons, animated HUD) in its own test place. V1 was not approved by DEV-1 and is kept as a backup. Assigned by DEV-1. | CLAUDE-1 | 2026-12-27 | `Features/DesignSystem-V2/` and a new page in the private Figma file. HUD and navigation icons only. No DEV 4 edits or locks. No uploads. 2026-12-27: phase 1 built and tested in Studio, played by DEV-1, who likes the icon art, colors and animation. HUD layout and shop continue in T-026. |
 | T-024 | DesignSystem V1: reusable buttons, menus, cards, icons, notifications, motion and sound, with an isolated showcase place. Assigned by DEV-1 on 2026-12-26. | CLAUDE-1 | 2026-12-26 | `Features/DesignSystem-V1/` and a new private Figma file. No DEV 4 edits or locks. Separate from T-019's drafts. 2026-12-26: built and tested in Studio. 2026-12-27: not approved by DEV-1, kept as a backup, replaced by T-025. |
 | T-023 | BeamShot: the camera shoots a beam of light that flies through the zones and hits a ghost. Stand-alone demo, version 2 uploaded. Assigned by DEV-1. | CLAUDE-1 | 2026-12-25 | `Features/BeamShot/`. No DEV 4 edits or locks. 2026-12-26: a separate DEV 4 working copy with BeamShot is ready for DEV-1 to playtest, in `Features/GhostSnaps-DEV-Integration/`. |
@@ -32,6 +31,7 @@ Only the lock holder may edit that file.
 
 | ID | What is needed | Who |
 |---|---|---|
+| T-027 | Next planned feature: CaptureExperience, starting with Stage 1, Cinematic Camera Equip Animation. DEV-1 will send the assignment in a new chat. Not started, not claimed | DEV-1 |
 | T-002 | Review the eight coordination files, then decide whether to commit and push them | Both developers |
 | T-003 | Fill in the "Who is who" table in `AGENTS.md` | Both developers |
 | T-004 | Answer the questions at the end of `GAME_VISION.md` | Both developers |
@@ -58,6 +58,7 @@ S-1 and S-2 are described in `CURRENT_STATUS.md`.
 
 | ID | Task | Owner | Finished | Result |
 |---|---|---|---|---|
+| T-026 | DesignSystem V2, Phase 2 and polish pass: HUD layout for each screen size and the new camera shop, in its own test place. Assigned by DEV-1. | CLAUDE-1 | 2026-12-28 | APPROVED by DEV-1 for future integration, after playing the final build. GPT-1 scored it 9.0/10. Not in DEV 4, nothing uploaded. Kept on DEV-1's computer in `Features/DesignSystem-V2-Phase2.1/`, with a checked backup. Integration needs a new task. See `AI_HANDOFF.md`. |
 | T-018 | Research only: compare 50 Roblox games with DEV 4 and write a ranked report (assigned by Brody) | CLAUDE-2 | 2026-12-25 | Report finished, with 35 ranked ideas, all PROPOSED. It is private to Brody and kept outside this repository. No game files changed. See `AI_HANDOFF.md`. |
 | T-022 | Fix the off-center zoom problem in a new copy | CLAUDE-1 | 2026-12-25 | [Northlight Fix 2](Prototypes/Northlight-Fix2/README.md). The aimed spot stays under the cursor in Studio. Fix 1, the original and DEV 4 unchanged. |
 | T-021 | Test the Northlight Fix 1 off-center zoom problem in Studio | CLAUDE-1 | 2026-12-25 | Confirmed. After two scrolls the target jumps to the other side of the screen. Not fixed. See `AI_HANDOFF.md`. No game files changed. |

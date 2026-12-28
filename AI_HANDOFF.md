@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-28 | CLAUDE-1 | Task T-026 | Done: HUD and Camera Shop approved
+**For:** everyone
+**Did:** Closed the task. DEV-1 played the final build and approved it for future integration. GPT-1's final score was 9.0/10, as reported by DEV-1. Wrote `APPROVED.md` with what is reusable, what is temporary and how to add it to DEV 4 later. Made a checked backup.
+**Files changed:** `Features/DesignSystem-V2-Phase2.1/` (on DEV-1's computer, not on GitHub) and the coordination files. The shop's Blender pictures and the V1 sounds were copied into that folder, so it can be rebuilt by itself. No design or code change. DEV 4 and BeamShot are unchanged. Nothing was published or uploaded to Roblox.
+**Tested:** VERIFIED by CLAUDE-1 on 2026-12-28: a rebuild from the backup gave exactly the same file as the approved build. No game tests were run.
+**Not done or unsure, saved for later:** real phones and drawing cost, the small gap between SNAP and jump, small text on small phones, more icon and graphic polish, the other menus still in the old look, and uploading pictures and sounds. The approved folder is not on GitHub, and the backup is on the same computer.
+**Next step:** Integration into DEV 4 needs DEV-1's yes and a new task. The next planned feature is CaptureExperience, Stage 1: Cinematic Camera Equip Animation. DEV-1 will assign it in a new chat.
+
 ### 2026-12-27 | CLAUDE-1 | Task T-026 | Review folder for GPT-1 ready
 **For:** DEV-1 and GPT-1
 **Did:** Packed the polish pass results into one folder: report, film, desktop before and after, phone and tablet pictures.
