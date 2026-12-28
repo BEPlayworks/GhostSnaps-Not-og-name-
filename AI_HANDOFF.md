@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-27 | CLAUDE-1 | Task T-026 | Review folder for GPT-1 ready
+**For:** DEV-1 and GPT-1
+**Did:** Packed the polish pass results into one folder: report, film, desktop before and after, phone and tablet pictures.
+**Files changed:** `Features/DesignSystem-V2-Phase2.1/FINAL-POLISH-REVIEW/` (on DEV-1's computer, not on GitHub). No design or code change.
+**Tested:** The four files open and match the final build. Game tests were not repeated.
+**Not done or unsure:** Same limits as the entry below.
+**Next step:** GPT-1 reviews, then DEV-1 decides.
+
 ### 2026-12-27 | CLAUDE-1 | Task T-026 | Polish pass done, waiting for approval
 **For:** DEV-1, and GPT-1 for review
 **Did:** The polish list from DEV-1 and GPT-1: narrower shop on desktop, readable sign, prices and ribbons, simpler camera cards, larger phone text and gear button, no jump on closing, safe fast reopening, smoother camera turning, clearer selection and a short purchase effect.
