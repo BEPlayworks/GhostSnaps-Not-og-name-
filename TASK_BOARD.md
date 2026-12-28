@@ -16,6 +16,7 @@ Only the lock holder may edit that file.
 
 | ID | Task | Owner | Started | Files or systems |
 |---|---|---|---|---|
+| T-027 | CaptureExperience V1: the whole capture loop in its own test place (platform, camera equip, aiming, roaming ghosts, luck dice, BeamShot V3.1, photograph, reveal, secret jackpot). Assigned by DEV-1 on 2026-12-28. | CLAUDE-1 | 2026-12-28 | New `Features/CaptureExperience_V1/`. Copies BeamShot and Design System code, never edits the approved folders. No DEV 4 edits or locks. No uploads or publishing. |
 | T-025 | DesignSystem V2, Phase 1: HUD graphics, depth and motion (3D-rendered icons, layered buttons, animated HUD) in its own test place. V1 was not approved by DEV-1 and is kept as a backup. Assigned by DEV-1. | CLAUDE-1 | 2026-12-27 | `Features/DesignSystem-V2/` and a new page in the private Figma file. HUD and navigation icons only. No DEV 4 edits or locks. No uploads. 2026-12-27: phase 1 built and tested in Studio, played by DEV-1, who likes the icon art, colors and animation. HUD layout and shop continue in T-026. |
 | T-024 | DesignSystem V1: reusable buttons, menus, cards, icons, notifications, motion and sound, with an isolated showcase place. Assigned by DEV-1 on 2026-12-26. | CLAUDE-1 | 2026-12-26 | `Features/DesignSystem-V1/` and a new private Figma file. No DEV 4 edits or locks. Separate from T-019's drafts. 2026-12-26: built and tested in Studio. 2026-12-27: not approved by DEV-1, kept as a backup, replaced by T-025. |
 | T-023 | BeamShot: the camera shoots a beam of light that flies through the zones and hits a ghost. Stand-alone demo, version 2 uploaded. Assigned by DEV-1. | CLAUDE-1 | 2026-12-25 | `Features/BeamShot/`. No DEV 4 edits or locks. 2026-12-26: a separate DEV 4 working copy with BeamShot is ready for DEV-1 to playtest, in `Features/GhostSnaps-DEV-Integration/`. |
@@ -31,7 +32,6 @@ Only the lock holder may edit that file.
 
 | ID | What is needed | Who |
 |---|---|---|
-| T-027 | Next planned feature: CaptureExperience, starting with Stage 1, Cinematic Camera Equip Animation. DEV-1 will send the assignment in a new chat. Not started, not claimed | DEV-1 |
 | T-002 | Review the eight coordination files, then decide whether to commit and push them | Both developers |
 | T-003 | Fill in the "Who is who" table in `AGENTS.md` | Both developers |
 | T-004 | Answer the questions at the end of `GAME_VISION.md` | Both developers |
