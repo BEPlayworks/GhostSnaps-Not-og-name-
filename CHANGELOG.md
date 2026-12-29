@@ -14,6 +14,14 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-28 | CaptureExperience V1.1 (in review) | CLAUDE-1 | T-027
+**Added:** A second version of the separate capture test place, with source code, documents, recordings and a review package. V1 is kept unchanged, with a backup.
+**Files:** `Features/CaptureExperience_V1_1/` only. Not part of DEV 4.
+**Tested:** VERIFIED in Studio on one PC with one player and scripted input. A few slow frames are not explained. No real phone, controller, mouse aiming or second player.
+**Commit:** Not committed
+
+---
+
 ## 2026-12-28 | CaptureExperience V1 (in review) | CLAUDE-1 | T-027
 **Added:** A separate test place with the whole capture loop, its source code, 26 original sounds (not uploaded), clips, a test report and an integration guide.
 **Files:** `Features/CaptureExperience_V1/` only. Not part of DEV 4.

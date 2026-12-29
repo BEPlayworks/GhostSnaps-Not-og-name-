@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-28 | CLAUDE-1 | Task T-027 | Partly done: CaptureExperience V1.1 saved, waiting for DEV-1
+**For:** DEV-1 and GPT-1
+**Did:** Built V1.1 after V1 was not approved: new camera throw, finder, dice, shot, hit, photograph, mutations, reveal and Secret scene, shorter waits, and fixes for the 15 technical points. DEV-1 then stopped development and testing. Only documents were finished after that. **V1.1 is not approved.**
+**Files changed:** new `Features/CaptureExperience_V1_1/` (on DEV-1's computer, not on GitHub) and the coordination files. V1, DEV 4, the approved BeamShot and the approved Design System are unchanged. Nothing was published or uploaded to Roblox.
+**Tested:** VERIFIED by CLAUDE-1 in Studio on 2026-12-28 on the final file, one PC, one player, scripted: 504 shots, no wrong or double reward, no stuck capture, 27 of 27 interruptions recovered, waiting times inside the targets for a normal roll at 250 studs. Details in the folder's `docs/TEST-REPORT.md`.
+**Not done or unsure:** 7 slow frames in the last test block, the worst 122 ms, are not explained. The check was stopped. The numbered review clips and comparison pictures are from slightly older builds, the final build is in `previews/final-build-recordings/`. No person has played V1.1. No real phone, controller, weak PC or second player. The original sounds are not uploaded.
+**Next step:** DEV-1 plays V1.1, GPT-1 reviews `previews/for-chatgpt/`. No more work until DEV-1 says so. The comparison pictures contain reference footage and must stay private.
+
 ### 2026-12-28 | CLAUDE-1 | Task T-027 | Partly done: ready for DEV-1's first playtest
 **For:** DEV-1 and GPT-1
 **Did:** Opened the reviewed build of CaptureExperience V1 in Studio for DEV-1. GPT-1's review score is 7.4/10, as reported by DEV-1. Status: not approved yet. No feedback was built.
