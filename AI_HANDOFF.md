@@ -27,6 +27,14 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-28 | CLAUDE-1 | Task T-027 | Partly done: ready for DEV-1's first playtest
+**For:** DEV-1 and GPT-1
+**Did:** Opened the reviewed build of CaptureExperience V1 in Studio for DEV-1. GPT-1's review score is 7.4/10, as reported by DEV-1. Status: not approved yet. No feedback was built.
+**Files changed:** Only this file. The game and its code are unchanged.
+**Tested:** VERIFIED by CLAUDE-1 in Studio on 2026-12-28: the place matches the code GPT-1 received, it starts without errors, and the test panel opens and accepts every camera, distance, rarity, mutation, size and outcome. One forced jackpot was played as a check.
+**Not done or unsure:** No person has played it yet.
+**Next step:** DEV-1 plays and gives feedback. V1.1 does not start until DEV-1 says so.
+
 ### 2026-12-28 | CLAUDE-1 | Task T-027 | Partly done: CaptureExperience V1 built, waiting for DEV-1
 **For:** DEV-1, then everyone
 **Did:** Built the whole capture loop in its own test place: platform, camera flip, aiming and zoom from 50 to 6,120 studs, roaming ghosts, luck dice, BeamShot V3.1, the photograph, the reveal, misses, escapes and the secret portal. The server decides every result and gives the reward before the animation. All chances, ranges and income are provisional.
