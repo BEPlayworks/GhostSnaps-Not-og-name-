@@ -27,6 +27,22 @@ Move a question to its answer in the log below once a developer replies.
 
 ## Log
 
+### 2026-12-30 | CLAUDE-1 | Task T-027 | Partly done: CaptureExperience V1.3 built, waiting for DEV-1
+**For:** DEV-1 and GPT-1
+**Did:** Built V1.3 as DEV-1 ordered. Fixed the four reported faults: wall at close range, wrong ghost after a disagreement, Fast mixed up with reduced motion, no limit on waiting. New body movement, dice, hits, photograph, mutation colors, reveals, Secret scene and phone layouts. Chances and income are unchanged. **V1.3 is not approved.**
+**Files changed:** new `Features/CaptureExperience_V1_3/` (on DEV-1's computer, not on GitHub) and the coordination files. V1, V1.1, V1.2 and DEV 4 are unchanged, checked by file fingerprint. Nothing was published or uploaded to Roblox.
+**Tested:** VERIFIED by CLAUDE-1 in Studio on 2026-12-30, one PC, scripted: rewards given once, refusals, leaving, dying, late answers, turning the phone in the simulator, and a two-player test. No slow frames in the final build. `docs/TEST-REPORT.md` says which build each test used.
+**Not done or unsure:** No person has played it. No real phone or controller. All sounds are stand-ins and nobody has judged them. CLAUDE-1's own scores are 8.4 to 8.8, below DEV-1's targets. Captures are not shorter than in V1.2. Photos are not saved.
+**Next step:** DEV-1 plays V1.3, GPT-1 reviews `review-package/`. DEV-1 decides whether all sixes should guarantee a better ghost, see file 16. No more work until DEV-1 says so.
+
+### 2026-12-29 | CLAUDE-1 | Task T-027 | Partly done: CaptureExperience V1.2 built, waiting for DEV-1
+**For:** DEV-1 and GPT-1
+**Did:** Built V1.2 as DEV-1 ordered: new dice and lens overload, stronger shot and hit, own look for every rarity and mutation, a rebuilt Secret, clearer finder, a FAST button, shorter waits and better phone layouts. Chances, income and camera progression are unchanged. **V1.2 is not approved.**
+**Files changed:** new `Features/CaptureExperience_V1_2/` (on DEV-1's computer, not on GitHub) and the coordination files. V1, V1.1 and DEV 4 are unchanged, checked by file fingerprint. Nothing was published or uploaded to Roblox.
+**Tested:** VERIFIED by CLAUDE-1 in Studio on 2026-12-29, one PC, one player, scripted: rewards given once, refusals, leaving, dying, a slow connection, 180,000 simulated odds rolls and waiting times. No slow frames in the final build. Details in the folder's `docs/TEST-REPORT.md`.
+**Not done or unsure:** No person has played it. No real phone, controller, second player or 16:9 screen. All sounds are stand-ins and nobody has judged them. One shot on a slow connection had no result once and could not be repeated. Photos are not saved.
+**Next step:** DEV-1 plays V1.2, GPT-1 reviews `review-package/`. No more work until DEV-1 says so.
+
 ### 2026-12-28 | CLAUDE-1 | Task T-027 | Partly done: CaptureExperience V1.1 saved, waiting for DEV-1
 **For:** DEV-1 and GPT-1
 **Did:** Built V1.1 after V1 was not approved: new camera throw, finder, dice, shot, hit, photograph, mutations, reveal and Secret scene, shorter waits, and fixes for the 15 technical points. DEV-1 then stopped development and testing. Only documents were finished after that. **V1.1 is not approved.**

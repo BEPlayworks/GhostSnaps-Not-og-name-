@@ -14,6 +14,22 @@ A record of changes to the project. **Newest first.** Add an entry whenever a pr
 
 ---
 
+## 2026-12-30 | CaptureExperience V1.3 (in review) | CLAUDE-1 | T-027
+**Added:** A fourth version of the separate capture test place, with source code, documents and a small review package. Earlier versions are kept unchanged.
+**Files:** `Features/CaptureExperience_V1_3/` only. Not part of DEV 4.
+**Tested:** VERIFIED in Studio on one PC with scripted input, including a two-player test. No person, real phone or controller.
+**Commit:** Not committed
+
+---
+
+## 2026-12-29 | CaptureExperience V1.2 (in review) | CLAUDE-1 | T-027
+**Added:** A third version of the separate capture test place, with source code, documents and a small review package. V1 and V1.1 are kept unchanged.
+**Files:** `Features/CaptureExperience_V1_2/` only. Not part of DEV 4.
+**Tested:** VERIFIED in Studio on one PC with one player and scripted input. No person, real phone, controller or second player.
+**Commit:** Not committed
+
+---
+
 ## 2026-12-28 | CaptureExperience V1.1 (in review) | CLAUDE-1 | T-027
 **Added:** A second version of the separate capture test place, with source code, documents, recordings and a review package. V1 is kept unchanged, with a backup.
 **Files:** `Features/CaptureExperience_V1_1/` only. Not part of DEV 4.
